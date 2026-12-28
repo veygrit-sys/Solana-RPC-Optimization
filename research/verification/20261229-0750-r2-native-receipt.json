@@ -1,0 +1,35 @@
+{
+  "sourceCommit": "d6d96f4afd4ff212f7f186450052ee1d706a3510",
+  "sourceBlobs": {
+    "native-and-sql-comparison/README.md": "ec4f74f2b3d4e1c7702684db0c841f21a4f2e75e",
+    "native-and-sql-comparison/environment-attempts.md": "6989526198a022f04a105d03d7054aa608924ffa",
+    "scale-sdk-native/README.md": "8878c3ae41a8f7af69be7cc3f53c786d86f2db80",
+    "scale-sdk-native/UPSTREAM-RECEIPT.md": "bafd93a0749fdd2bdc15ddf2a0c94a7ca8254c8f",
+    "scale-sdk-native/superbank-native-result.json": "6d50930de8238dbc40257c7fbd41f8334554bbdd",
+    "scale-sdk-native/agave-sdk-result.json": "ae3ed6c3d9434f09867be1a21d2d74e9798ab563"
+  },
+  "results": [
+    {
+      "distinct": 8,
+      "p50Ratio": 7.734095692133415,
+      "pairedMedian": 7.410736904717776,
+      "bytesReduction": 0.9955224904004388,
+      "callsReduction": 0.875
+    },
+    {
+      "distinct": 301,
+      "p50Ratio": 4.615349327776019,
+      "pairedMedian": 4.788047564161674,
+      "bytesReduction": 0.8525684385170059,
+      "callsReduction": 0.75
+    },
+    {
+      "distinct": 2048,
+      "p50Ratio": 1.0911910020878661,
+      "pairedMedian": 0.9456094654547637,
+      "bytesReduction": 0,
+      "callsReduction": 0
+    }
+  ],
+  "scope": "saved-log audit only"
+}
