@@ -56,3 +56,6 @@ Synthetic JSON-body byte counts include a one-record negative case. [Fixed evide
 
 ## Actual official SDK comparison (2026-12-29 JST)
 [Solana Kit 8.7.0 comparison](research/verification/20261229-official-kit-comparison/README.md): actual official client and localhost HTTP, synthetic immutable server; 504 timed observations, 12 matched workload/concurrency comparisons. Mixed 301-key workload 5.38x sequential / 6.85x concurrent, 85.3% JSON-body reduction. Unique 128-byte tests regress; native Agave/Cloudbreak/Superbank and production validation remain open.
+
+## Native and SQL-layer comparison (2026-12-29 JST)
+[Actual Agave 2.2.20 local node, Cloudbreak/Superbank SQL layers and Lean](research/verification/20261229-native-and-sql-comparison/README.md): mixed native RPC 6.67x (fast variant 6.81x ratio of medians), 4.10x lower planning overhead; unique tail/median non-regression remains open. Cloudbreak PostgreSQL WASM and Superbank embedded ClickHouse exact upstream SQL only. Newer Agave blocked by io_uring. Four Lean theorems per policy, bounded JS correspondence; no whole-runtime proof or production claim.

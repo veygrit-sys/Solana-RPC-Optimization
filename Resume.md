@@ -18,3 +18,6 @@ Original benchmark logs and proof compiler logs remain historical. Compare only 
 
 ## Actual official SDK comparison (Node 24)
 See [the pinned Kit benchmark](research/verification/20261229-official-kit-comparison/README.md) for dependency installation, 22 boundary checks, Python guard and 504 timing samples. The local server is synthetic; no live RPC or native backend is used.
+
+## Native and SQL-layer follow-up
+[Reproduce the adaptive planner, native Agave 2.2.20 local RPC, Cloudbreak/Superbank SQL layers and Lean checks](research/verification/20261229-native-and-sql-comparison/README.md). Full current-native/server and unique p95 gates remain open.
