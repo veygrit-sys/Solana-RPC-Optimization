@@ -53,3 +53,6 @@ Synthetic JSON-body byte counts include a one-record negative case. [Fixed evide
 [R2-08の同一ビュー確定境界](research/verification/20261228-2150-rpc2-terminal-corroboration/README.md)。固定担当の合成検証。
 
 [R2-08 ビュー切替の限定証拠](research/verification/20261228-2250-rpc2-view-rollover/README.md)。
+
+## Actual official SDK comparison (2026-12-29 JST)
+[Solana Kit 8.7.0 comparison](research/verification/20261229-official-kit-comparison/README.md): actual official client and localhost HTTP, synthetic immutable server; 504 timed observations, 12 matched workload/concurrency comparisons. Mixed 301-key workload 5.38x sequential / 6.85x concurrent, 85.3% JSON-body reduction. Unique 128-byte tests regress; native Agave/Cloudbreak/Superbank and production validation remain open.

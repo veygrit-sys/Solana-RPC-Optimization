@@ -1,0 +1,5 @@
+{
+  "checks": 22,
+  "failures": 0,
+  "scope": "exact fixture view supplied by caller; slot equality alone cannot establish bank identity"
+}
