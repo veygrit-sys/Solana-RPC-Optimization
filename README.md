@@ -47,3 +47,5 @@ Synthetic JSON-body byte counts include a one-record negative case. [Fixed evide
 - 2026-12-28 [R2-07 同一スロット内のキャッシュ照合](research/verification/20261228-1850-rpc2-cache-view-identity/README.md)。部分合成検証。
 
 - 2026-12-28 [R2-07 被覆の更新と否定キャッシュ](research/verification/20261228-1950-rpc2-coverage-refinement/README.md) を受領。
+
+- 2026-12-28 [R2-08 提供者を重複排除した観測一致](research/verification/20261228-2050-rpc2-source-corroboration/README.md) を受領。

@@ -1,0 +1,7 @@
+{
+  "histories": 20736,
+  "observations": 82944,
+  "settled": 7470,
+  "conflicts": 38394,
+  "replayed_message_false_corroboration": 2979
+}
