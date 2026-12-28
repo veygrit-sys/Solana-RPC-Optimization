@@ -1,10 +1,13 @@
-# Proposed research plan
+# Current research roadmap — RPC 2.0
 
-Proposed duration: 3–4 months after an award; adjust to sponsor agreement. The five-minute reproducible evidence precedes the funded work.
+[RPC2-ROADMAP.md](RPC2-ROADMAP.md) is the current ten-work-package plan and acceptance protocol. The previous fixed-view plan remains background evidence in Git history. Proposed duration 3–4 months after a possible award; no sponsor approval implied.
 
-1. **M1: RPC contract** (65 hours). Pin SDK and Agave; document fixed view, ordering, 100-address chunking, null semantics and representative read-only workload corpus.
-2. **M2: Adapter** (95 hours). Implement local SDK request/response adapter; establish exact order, duplicates and failure behavior; include adverse cohorts.
-3. **M3: Verification** (90 hours). Run equal-semantics comparisons, count requests and bytes, measure p50/p95/RSS and validate view/fork assumptions and Lean obligations.
-4. **M4: Community deliverables** (50 hours). Reproduction, bilingual report, integration docs and free-use release plan subject to rights and approval.
+| Milestone | Hours | Budget | Acceptance |
+|---|---:|---:|---|
+| M1 | 50 | $5,000 | Pinned spec, method mapping, native baseline and fixtures |
+| M2 | 100 | $10,000 | Local read adapter and account/history index optimization |
+| M3 | 80 | $8,000 | Equal-semantics evaluation; Lean and refinement where proven; adverse conditions |
+| M4 | 70 | $7,000 | Migration compatibility toolkit, instructions and bilingual report |
+| Total | 300 | $30,000 | Subject to agreement |
 
-Release gates: independent replay, exact dependencies, negative test evidence, comparable performance conditions, bounded proof claims, license and eligibility review, and separate approval for any publication or application. Keep unsuccessful cases and state unresolved work.
+Keep original evidence, failed cases and scope. Private free local work only; no public release or application without approval.
