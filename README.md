@@ -43,3 +43,5 @@ A synthetic SQLite comparison preserves the newest tombstone. The full-output be
 ### R2-06 same-view batching
 
 Synthetic JSON-body byte counts include a one-record negative case. [Fixed evidence](research/verification/20261228-1750-rpc2-same-view-json-batching/README.md). The official runtime and end-to-end performance are still open.
+
+- 2026-12-28 [R2-07 同一スロット内のキャッシュ照合](research/verification/20261228-1850-rpc2-cache-view-identity/README.md)。部分合成検証。

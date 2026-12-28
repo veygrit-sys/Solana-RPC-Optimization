@@ -1,0 +1,11 @@
+{
+  "traces": 20736,
+  "reads": 82944,
+  "cache_backend_calls": 73140,
+  "slot_only_wrong_reads": 5832,
+  "same_slot_fork_and_commitment": [
+    3,
+    3,
+    1
+  ]
+}
