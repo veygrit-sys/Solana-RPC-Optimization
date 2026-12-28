@@ -21,3 +21,6 @@ See [the pinned Kit benchmark](research/verification/20261229-official-kit-compa
 
 ## Native and SQL-layer follow-up
 [Reproduce the adaptive planner, native Agave 2.2.20 local RPC, Cloudbreak/Superbank SQL layers and Lean checks](research/verification/20261229-native-and-sql-comparison/README.md). Full current-native/server and unique p95 gates remain open.
+
+## Scale SDK and native Superbank evidence (2026-12-29 JST)
+[Private SDK v0.1.0, native Superbank server and 32K scale tests](research/verification/20261229-scale-sdk-native/README.md): actual Superbank v0.8.1 + native ClickHouse 4.62x mixed / 7.73x repeated; official Kit synthetic mixed 19.66x, body 96.3% and peak client RSS 34.7% lower. Unique auto large 0.81x remains unresolved; knownUnique shares stock path. 45 Node tests, actual Kit on old Agave and Superbank, three Lean window theorems. Current Agave and full Cloudbreak remain blocked; no production certification. [Prospective USD 65,000 scope and gates](research/verification/20261229-scale-sdk-native/GRANT-65000.md). Not submitted.

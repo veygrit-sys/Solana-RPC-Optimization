@@ -59,3 +59,6 @@ Synthetic JSON-body byte counts include a one-record negative case. [Fixed evide
 
 ## Native and SQL-layer comparison (2026-12-29 JST)
 [Actual Agave 2.2.20 local node, Cloudbreak/Superbank SQL layers and Lean](research/verification/20261229-native-and-sql-comparison/README.md): mixed native RPC 6.67x (fast variant 6.81x ratio of medians), 4.10x lower planning overhead; unique tail/median non-regression remains open. Cloudbreak PostgreSQL WASM and Superbank embedded ClickHouse exact upstream SQL only. Newer Agave blocked by io_uring. Four Lean theorems per policy, bounded JS correspondence; no whole-runtime proof or production claim.
+
+## Scale SDK and native Superbank evidence (2026-12-29 JST)
+[Private SDK v0.1.0, native Superbank server and 32K scale tests](research/verification/20261229-scale-sdk-native/README.md): actual Superbank v0.8.1 + native ClickHouse 4.62x mixed / 7.73x repeated; official Kit synthetic mixed 19.66x, body 96.3% and peak client RSS 34.7% lower. Unique auto large 0.81x remains unresolved; knownUnique shares stock path. 45 Node tests, actual Kit on old Agave and Superbank, three Lean window theorems. Current Agave and full Cloudbreak remain blocked; no production certification. [Prospective USD 65,000 scope and gates](research/verification/20261229-scale-sdk-native/GRANT-65000.md). Not submitted.

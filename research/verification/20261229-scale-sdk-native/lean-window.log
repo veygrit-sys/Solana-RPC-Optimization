@@ -1,0 +1,3 @@
+'Windowed.window_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windowed.run_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windowed.no_missing' depends on axioms: [propext, Classical.choice, Quot.sound]

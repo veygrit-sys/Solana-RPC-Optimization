@@ -1,0 +1,27 @@
+{
+  "kit": "8.7.0",
+  "superbank": "0.8.1",
+  "contextSlot": "40",
+  "results": [
+    {
+      "distinct": 8,
+      "length": 2048,
+      "nulls": 512,
+      "ok": true
+    },
+    {
+      "distinct": 301,
+      "length": 2048,
+      "nulls": 293,
+      "ok": true
+    },
+    {
+      "distinct": 2048,
+      "length": 2048,
+      "nulls": 293,
+      "ok": true
+    }
+  ],
+  "staleViewRejected": true,
+  "scope": "Official native server; fixed synthetic tables, no ingestion. Exact returned status comparison, not live production certification."
+}

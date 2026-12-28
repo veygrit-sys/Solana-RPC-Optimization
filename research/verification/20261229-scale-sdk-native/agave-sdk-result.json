@@ -1,0 +1,23 @@
+{
+  "version": {
+    "feature-set": 3073396398,
+    "solana-core": "2.2.20"
+  },
+  "kit": "8.7.0",
+  "results": [
+    {
+      "distinct": 301,
+      "length": 2048,
+      "oracle": true,
+      "stockHintEqual": true
+    },
+    {
+      "distinct": 2048,
+      "length": 2048,
+      "oracle": true,
+      "stockHintEqual": true
+    }
+  ],
+  "untrustedAutoRejected": true,
+  "scope": "Actual local validator, immutable synthetic genesis contents, evolving bank slot: use production-safe stock/knownUnique paths only; strict coalescing disabled; no performance claim on latest Agave."
+}

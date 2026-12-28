@@ -1,0 +1,10 @@
+import {createSolanaRpc,address} from '@solana/kit';
+import {lookupAccounts,streamAccounts,type AccountValue} from './index.mjs';
+const rpc=createSolanaRpc('http://127.0.0.1:18899');
+const keys=[address('11111111111111111111111111111111')];
+const values:Promise<readonly AccountValue[]>=lookupAccounts(rpc,keys);
+const iter=streamAccounts(rpc,keys,{mode:'auto',frozenView:{immutable:true,slot:42n}});
+void values;void iter;
+import {signature} from '@solana/kit';
+import {lookupSignatureStatuses,type HistoryStatus} from './history.mjs';
+const statuses:Promise<readonly HistoryStatus[]>=lookupSignatureStatuses(rpc,[signature('1'.repeat(64))]);void statuses;

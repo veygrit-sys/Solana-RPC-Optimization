@@ -1,0 +1,46 @@
+[
+  {
+    "id": "@veygrit-private/solana-read-batch@0.1.0",
+    "name": "@veygrit-private/solana-read-batch",
+    "version": "0.1.0",
+    "size": 7778,
+    "unpackedSize": 19341,
+    "shasum": "66d3efa0cd4845f11ee3b344b51c1f02f1f96f14",
+    "integrity": "sha512-PeHQRlkWRcP0+FpMC8cdRNhdc0ol+12IkEnkd/4IqbZ3ay7oOEj2lo4mEx3+xd4rDMixSM2uk7jEr9D6HySMQg==",
+    "filename": "veygrit-private-solana-read-batch-0.1.0.tgz",
+    "files": [
+      {
+        "path": "README.md",
+        "size": 10394,
+        "mode": 420
+      },
+      {
+        "path": "history.d.mts",
+        "size": 592,
+        "mode": 420
+      },
+      {
+        "path": "history.mjs",
+        "size": 2138,
+        "mode": 420
+      },
+      {
+        "path": "index.d.mts",
+        "size": 940,
+        "mode": 420
+      },
+      {
+        "path": "index.mjs",
+        "size": 4628,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 649,
+        "mode": 420
+      }
+    ],
+    "entryCount": 6,
+    "bundled": []
+  }
+]

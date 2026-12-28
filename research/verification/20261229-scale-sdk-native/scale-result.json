@@ -1,0 +1,1205 @@
+{
+  "environment": {
+    "node": "v24.24.0",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "os": "6.18.64",
+    "kit": "8.7.0"
+  },
+  "scope": "Official Kit actual localhost HTTP; frozen synthetic fixture; 2 fresh client processes/mode, 5 timed samples per process after one warmup. Stock and auto use same adapter/batching/concurrency, isolated client peak RSS includes fixture input and verification, exact bytes server-side exclude TCP headers, no TLS/compression; no live RPC or official node benchmark.",
+  "summary": [
+    {
+      "case": "mixed-32768-301",
+      "n": 32768,
+      "distinct": 301,
+      "payloadBytes": 512,
+      "modes": {
+        "stock": {
+          "p50_ms": 1832.9318989999992,
+          "p95_ms": 2465.182002,
+          "calls": 328,
+          "bodyBytes": 22788716,
+          "peakClientRssKiB": 446292,
+          "digest": "bfea131727546857696e16809121f8dd8b190f63a3e163a80719e5c7d2fe2134"
+        },
+        "auto": {
+          "p50_ms": 93.24820200000022,
+          "p95_ms": 142.56905499999993,
+          "calls": 16,
+          "bodyBytes": 838012,
+          "peakClientRssKiB": 291604,
+          "digest": "bfea131727546857696e16809121f8dd8b190f63a3e163a80719e5c7d2fe2134"
+        }
+      }
+    },
+    {
+      "case": "repeated-32768-8",
+      "n": 32768,
+      "distinct": 8,
+      "payloadBytes": 1024,
+      "modes": {
+        "stock": {
+          "p50_ms": 1409.4210189999994,
+          "p95_ms": 1713.0139100000006,
+          "calls": 168,
+          "bodyBytes": 19666728,
+          "peakClientRssKiB": 439712,
+          "digest": "61267d281a46939108187716c4f04a0525b87a383feb9c6887cfd90bd4ed9c3e"
+        },
+        "auto": {
+          "p50_ms": 15.667136000000028,
+          "p95_ms": 30.075819000000138,
+          "calls": 4,
+          "bodyBytes": 38204,
+          "peakClientRssKiB": 273584,
+          "digest": "61267d281a46939108187716c4f04a0525b87a383feb9c6887cfd90bd4ed9c3e"
+        }
+      }
+    },
+    {
+      "case": "unique-16384-small",
+      "n": 16384,
+      "distinct": 16384,
+      "payloadBytes": 128,
+      "modes": {
+        "stock": {
+          "p50_ms": 445.5948119999998,
+          "p95_ms": 886.9360509999999,
+          "calls": 164,
+          "bodyBytes": 4902614,
+          "peakClientRssKiB": 286456,
+          "digest": "f3a602ecd965dc557bd2da87a6e38480a2d2d0cf3d4c64dffe7ecdf38c3c899c"
+        },
+        "auto": {
+          "p50_ms": 454.56149099999993,
+          "p95_ms": 745.064041,
+          "calls": 164,
+          "bodyBytes": 4902614,
+          "peakClientRssKiB": 284780,
+          "digest": "f3a602ecd965dc557bd2da87a6e38480a2d2d0cf3d4c64dffe7ecdf38c3c899c"
+        },
+        "hint": {
+          "p50_ms": 458.53869399999985,
+          "p95_ms": 586.6964359999997,
+          "calls": 164,
+          "bodyBytes": 4902614,
+          "peakClientRssKiB": 276616,
+          "digest": "f3a602ecd965dc557bd2da87a6e38480a2d2d0cf3d4c64dffe7ecdf38c3c899c"
+        }
+      }
+    },
+    {
+      "case": "unique-16384-large",
+      "n": 16384,
+      "distinct": 16384,
+      "payloadBytes": 1024,
+      "modes": {
+        "stock": {
+          "p50_ms": 1342.2502639999993,
+          "p95_ms": 1754.7196780000013,
+          "calls": 164,
+          "bodyBytes": 20183516,
+          "peakClientRssKiB": 467408,
+          "digest": "5d4459a4d993fd1b7922153722dbe1af5628cef8c63720cbc76f0faa99501b47"
+        },
+        "auto": {
+          "p50_ms": 1662.934914999999,
+          "p95_ms": 1960.714856,
+          "calls": 164,
+          "bodyBytes": 20183516,
+          "peakClientRssKiB": 424612,
+          "digest": "5d4459a4d993fd1b7922153722dbe1af5628cef8c63720cbc76f0faa99501b47"
+        },
+        "hint": {
+          "p50_ms": 1238.0715570000002,
+          "p95_ms": 1690.9233990000002,
+          "calls": 164,
+          "bodyBytes": 20183516,
+          "peakClientRssKiB": 467816,
+          "digest": "5d4459a4d993fd1b7922153722dbe1af5628cef8c63720cbc76f0faa99501b47"
+        }
+      }
+    },
+    {
+      "case": "clustered-16384",
+      "n": 16384,
+      "distinct": 14344,
+      "payloadBytes": 128,
+      "modes": {
+        "stock": {
+          "p50_ms": 388.7359470000001,
+          "p95_ms": 642.192634,
+          "calls": 154,
+          "bodyBytes": 4581164,
+          "peakClientRssKiB": 280312,
+          "digest": "72c2e4faa626bd331eaa1280a5b604d8b8c7c32ecd023be7f2355096d8902b74"
+        },
+        "auto": {
+          "p50_ms": 356.5210030000003,
+          "p95_ms": 642.8430380000002,
+          "calls": 154,
+          "bodyBytes": 4581164,
+          "peakClientRssKiB": 284432,
+          "digest": "72c2e4faa626bd331eaa1280a5b604d8b8c7c32ecd023be7f2355096d8902b74"
+        }
+      }
+    }
+  ],
+  "raw": [
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "mixed-32768-301",
+      "rows": [
+        {
+          "ms": 2121.9540469999997,
+          "cpuMs": 2327.209,
+          "calls": 328,
+          "bytesIn": 1205854,
+          "bytesOut": 21582238
+        },
+        {
+          "ms": 1640.165997,
+          "cpuMs": 1670.677,
+          "calls": 328,
+          "bytesIn": 1205854,
+          "bytesOut": 21582238
+        },
+        {
+          "ms": 1652.5430779999997,
+          "cpuMs": 1672.427,
+          "calls": 328,
+          "bytesIn": 1206166,
+          "bytesOut": 21582550
+        },
+        {
+          "ms": 1653.923800999999,
+          "cpuMs": 1728.029,
+          "calls": 328,
+          "bytesIn": 1206182,
+          "bytesOut": 21582566
+        },
+        {
+          "ms": 1647.3661350000002,
+          "cpuMs": 1720.524,
+          "calls": 328,
+          "bytesIn": 1206182,
+          "bytesOut": 21582566
+        }
+      ],
+      "peakClientRssKiB": 446292,
+      "digest": "bfea131727546857696e16809121f8dd8b190f63a3e163a80719e5c7d2fe2134"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "mixed-32768-301",
+      "rows": [
+        {
+          "ms": 105.72731499999998,
+          "cpuMs": 119.477,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        },
+        {
+          "ms": 109.91916400000002,
+          "cpuMs": 187.47,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        },
+        {
+          "ms": 81.18860700000005,
+          "cpuMs": 86.752,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        },
+        {
+          "ms": 72.63554499999987,
+          "cpuMs": 78.381,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        },
+        {
+          "ms": 81.61181099999999,
+          "cpuMs": 89.735,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        }
+      ],
+      "peakClientRssKiB": 290780,
+      "digest": "bfea131727546857696e16809121f8dd8b190f63a3e163a80719e5c7d2fe2134"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "mixed-32768-301",
+      "rows": [
+        {
+          "ms": 107.45604299999991,
+          "cpuMs": 119.077,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        },
+        {
+          "ms": 107.15835399999992,
+          "cpuMs": 162.134,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        },
+        {
+          "ms": 93.24820200000022,
+          "cpuMs": 159.918,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        },
+        {
+          "ms": 142.56905499999993,
+          "cpuMs": 160.271,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        },
+        {
+          "ms": 89.10364099999993,
+          "cpuMs": 90.922,
+          "calls": 16,
+          "bytesIn": 44740,
+          "bytesOut": 793272
+        }
+      ],
+      "peakClientRssKiB": 291604,
+      "digest": "bfea131727546857696e16809121f8dd8b190f63a3e163a80719e5c7d2fe2134"
+    },
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "mixed-32768-301",
+      "rows": [
+        {
+          "ms": 2465.182002,
+          "cpuMs": 2621.47,
+          "calls": 328,
+          "bytesIn": 1205854,
+          "bytesOut": 21582238
+        },
+        {
+          "ms": 1929.1883360000002,
+          "cpuMs": 2008.069,
+          "calls": 328,
+          "bytesIn": 1205854,
+          "bytesOut": 21582238
+        },
+        {
+          "ms": 1832.9318989999992,
+          "cpuMs": 1951.425,
+          "calls": 328,
+          "bytesIn": 1206166,
+          "bytesOut": 21582550
+        },
+        {
+          "ms": 1921.7589169999992,
+          "cpuMs": 2245.114,
+          "calls": 328,
+          "bytesIn": 1206182,
+          "bytesOut": 21582566
+        },
+        {
+          "ms": 2093.729310999999,
+          "cpuMs": 2098.4,
+          "calls": 328,
+          "bytesIn": 1206182,
+          "bytesOut": 21582566
+        }
+      ],
+      "peakClientRssKiB": 430232,
+      "digest": "bfea131727546857696e16809121f8dd8b190f63a3e163a80719e5c7d2fe2134"
+    },
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "repeated-32768-8",
+      "rows": [
+        {
+          "ms": 1713.0139100000006,
+          "cpuMs": 1818.407,
+          "calls": 168,
+          "bytesIn": 606032,
+          "bytesOut": 19060376
+        },
+        {
+          "ms": 1398.7276199999997,
+          "cpuMs": 1484.332,
+          "calls": 168,
+          "bytesIn": 606032,
+          "bytesOut": 19060376
+        },
+        {
+          "ms": 1590.8943120000004,
+          "cpuMs": 1610.803,
+          "calls": 168,
+          "bytesIn": 606192,
+          "bytesOut": 19060536
+        },
+        {
+          "ms": 1409.4210189999994,
+          "cpuMs": 1456.529,
+          "calls": 168,
+          "bytesIn": 606200,
+          "bytesOut": 19060544
+        },
+        {
+          "ms": 1450.6862349999992,
+          "cpuMs": 1561.831,
+          "calls": 168,
+          "bytesIn": 606200,
+          "bytesOut": 19060544
+        }
+      ],
+      "peakClientRssKiB": 439712,
+      "digest": "61267d281a46939108187716c4f04a0525b87a383feb9c6887cfd90bd4ed9c3e"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "repeated-32768-8",
+      "rows": [
+        {
+          "ms": 30.075819000000138,
+          "cpuMs": 29.954,
+          "calls": 4,
+          "bytesIn": 1568,
+          "bytesOut": 36628
+        },
+        {
+          "ms": 12.963387999999895,
+          "cpuMs": 17.706,
+          "calls": 4,
+          "bytesIn": 1570,
+          "bytesOut": 36630
+        },
+        {
+          "ms": 15.766542000000072,
+          "cpuMs": 12.59,
+          "calls": 4,
+          "bytesIn": 1572,
+          "bytesOut": 36632
+        },
+        {
+          "ms": 17.440324999999802,
+          "cpuMs": 15.433,
+          "calls": 4,
+          "bytesIn": 1572,
+          "bytesOut": 36632
+        },
+        {
+          "ms": 15.667136000000028,
+          "cpuMs": 14.103,
+          "calls": 4,
+          "bytesIn": 1572,
+          "bytesOut": 36632
+        }
+      ],
+      "peakClientRssKiB": 273368,
+      "digest": "61267d281a46939108187716c4f04a0525b87a383feb9c6887cfd90bd4ed9c3e"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "repeated-32768-8",
+      "rows": [
+        {
+          "ms": 19.93865299999993,
+          "cpuMs": 28.617,
+          "calls": 4,
+          "bytesIn": 1568,
+          "bytesOut": 36628
+        },
+        {
+          "ms": 29.67838299999994,
+          "cpuMs": 32.336,
+          "calls": 4,
+          "bytesIn": 1570,
+          "bytesOut": 36630
+        },
+        {
+          "ms": 8.79114699999991,
+          "cpuMs": 8.183,
+          "calls": 4,
+          "bytesIn": 1572,
+          "bytesOut": 36632
+        },
+        {
+          "ms": 10.348398999999972,
+          "cpuMs": 9.368,
+          "calls": 4,
+          "bytesIn": 1572,
+          "bytesOut": 36632
+        },
+        {
+          "ms": 9.724868000000015,
+          "cpuMs": 10.452,
+          "calls": 4,
+          "bytesIn": 1572,
+          "bytesOut": 36632
+        }
+      ],
+      "peakClientRssKiB": 273584,
+      "digest": "61267d281a46939108187716c4f04a0525b87a383feb9c6887cfd90bd4ed9c3e"
+    },
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "repeated-32768-8",
+      "rows": [
+        {
+          "ms": 1405.4476359999999,
+          "cpuMs": 1515.485,
+          "calls": 168,
+          "bytesIn": 606032,
+          "bytesOut": 19060376
+        },
+        {
+          "ms": 1242.5769899999996,
+          "cpuMs": 1240.297,
+          "calls": 168,
+          "bytesIn": 606032,
+          "bytesOut": 19060376
+        },
+        {
+          "ms": 1260.9176120000002,
+          "cpuMs": 1310.987,
+          "calls": 168,
+          "bytesIn": 606192,
+          "bytesOut": 19060536
+        },
+        {
+          "ms": 1578.7525559999995,
+          "cpuMs": 1579.075,
+          "calls": 168,
+          "bytesIn": 606200,
+          "bytesOut": 19060544
+        },
+        {
+          "ms": 1635.2317380000004,
+          "cpuMs": 1661.688,
+          "calls": 168,
+          "bytesIn": 606200,
+          "bytesOut": 19060544
+        }
+      ],
+      "peakClientRssKiB": 431480,
+      "digest": "61267d281a46939108187716c4f04a0525b87a383feb9c6887cfd90bd4ed9c3e"
+    },
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "unique-16384-small",
+      "rows": [
+        {
+          "ms": 387.647559,
+          "cpuMs": 427.255,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 886.9360509999999,
+          "cpuMs": 845.057,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 445.95485099999996,
+          "cpuMs": 497.39,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 394.60031200000003,
+          "cpuMs": 398.521,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 445.5948119999998,
+          "cpuMs": 462.939,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        }
+      ],
+      "peakClientRssKiB": 278172,
+      "digest": "f3a602ecd965dc557bd2da87a6e38480a2d2d0cf3d4c64dffe7ecdf38c3c899c"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "unique-16384-small",
+      "rows": [
+        {
+          "ms": 559.754267,
+          "cpuMs": 608.827,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 678.546683,
+          "cpuMs": 728.19,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 458.9708700000001,
+          "cpuMs": 504.512,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 421.0819200000001,
+          "cpuMs": 432.797,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 433.3376090000006,
+          "cpuMs": 458.44,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        }
+      ],
+      "peakClientRssKiB": 268136,
+      "digest": "f3a602ecd965dc557bd2da87a6e38480a2d2d0cf3d4c64dffe7ecdf38c3c899c"
+    },
+    {
+      "type": "result",
+      "mode": "hint",
+      "case": "unique-16384-small",
+      "rows": [
+        {
+          "ms": 451.909361,
+          "cpuMs": 501.92,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 586.6964359999997,
+          "cpuMs": 637.679,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 474.4246540000004,
+          "cpuMs": 509.461,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 556.7336100000002,
+          "cpuMs": 540.371,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 416.9193610000002,
+          "cpuMs": 439.438,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        }
+      ],
+      "peakClientRssKiB": 271288,
+      "digest": "f3a602ecd965dc557bd2da87a6e38480a2d2d0cf3d4c64dffe7ecdf38c3c899c"
+    },
+    {
+      "type": "result",
+      "mode": "hint",
+      "case": "unique-16384-small",
+      "rows": [
+        {
+          "ms": 458.53869399999985,
+          "cpuMs": 510.898,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 510.6646260000002,
+          "cpuMs": 588.648,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 464.5570520000001,
+          "cpuMs": 523.605,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 372.5530530000001,
+          "cpuMs": 378.559,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 391.42166799999995,
+          "cpuMs": 412.732,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        }
+      ],
+      "peakClientRssKiB": 276616,
+      "digest": "f3a602ecd965dc557bd2da87a6e38480a2d2d0cf3d4c64dffe7ecdf38c3c899c"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "unique-16384-small",
+      "rows": [
+        {
+          "ms": 745.064041,
+          "cpuMs": 769.203,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 509.7539590000001,
+          "cpuMs": 596.48,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 413.34056699999974,
+          "cpuMs": 477.112,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 419.0152119999998,
+          "cpuMs": 424.734,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 454.56149099999993,
+          "cpuMs": 476.591,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        }
+      ],
+      "peakClientRssKiB": 284780,
+      "digest": "f3a602ecd965dc557bd2da87a6e38480a2d2d0cf3d4c64dffe7ecdf38c3c899c"
+    },
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "unique-16384-small",
+      "rows": [
+        {
+          "ms": 410.79157299999997,
+          "cpuMs": 473.484,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 506.513551,
+          "cpuMs": 600.893,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 639.2648370000002,
+          "cpuMs": 693.611,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 448.397062,
+          "cpuMs": 462.36,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        },
+        {
+          "ms": 418.029849,
+          "cpuMs": 445.923,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 4297259
+        }
+      ],
+      "peakClientRssKiB": 286456,
+      "digest": "f3a602ecd965dc557bd2da87a6e38480a2d2d0cf3d4c64dffe7ecdf38c3c899c"
+    },
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "unique-16384-large",
+      "rows": [
+        {
+          "ms": 1367.726346,
+          "cpuMs": 1437.421,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1525.361414,
+          "cpuMs": 1624.331,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1342.4020569999993,
+          "cpuMs": 1383.066,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1674.0190319999992,
+          "cpuMs": 1755.157,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1754.7196780000013,
+          "cpuMs": 1755.59,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        }
+      ],
+      "peakClientRssKiB": 392776,
+      "digest": "5d4459a4d993fd1b7922153722dbe1af5628cef8c63720cbc76f0faa99501b47"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "unique-16384-large",
+      "rows": [
+        {
+          "ms": 1960.714856,
+          "cpuMs": 2073.031,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1848.4613879999997,
+          "cpuMs": 1919.879,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1505.2392329999993,
+          "cpuMs": 1577.614,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1193.5046060000004,
+          "cpuMs": 1276.062,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1475.1923540000007,
+          "cpuMs": 1474.98,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        }
+      ],
+      "peakClientRssKiB": 406584,
+      "digest": "5d4459a4d993fd1b7922153722dbe1af5628cef8c63720cbc76f0faa99501b47"
+    },
+    {
+      "type": "result",
+      "mode": "hint",
+      "case": "unique-16384-large",
+      "rows": [
+        {
+          "ms": 1235.395655,
+          "cpuMs": 1340.802,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1255.645693,
+          "cpuMs": 1277.191,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1238.0715570000002,
+          "cpuMs": 1296.279,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1245.6608729999998,
+          "cpuMs": 1277.659,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1234.1562300000005,
+          "cpuMs": 1328.754,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        }
+      ],
+      "peakClientRssKiB": 467816,
+      "digest": "5d4459a4d993fd1b7922153722dbe1af5628cef8c63720cbc76f0faa99501b47"
+    },
+    {
+      "type": "result",
+      "mode": "hint",
+      "case": "unique-16384-large",
+      "rows": [
+        {
+          "ms": 1391.658252,
+          "cpuMs": 1513.176,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1194.9213290000002,
+          "cpuMs": 1234.998,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1690.9233990000002,
+          "cpuMs": 1721.78,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1397.468003,
+          "cpuMs": 1457.639,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1175.539984,
+          "cpuMs": 1205.54,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        }
+      ],
+      "peakClientRssKiB": 428076,
+      "digest": "5d4459a4d993fd1b7922153722dbe1af5628cef8c63720cbc76f0faa99501b47"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "unique-16384-large",
+      "rows": [
+        {
+          "ms": 1780.183172,
+          "cpuMs": 1901.256,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1893.2019559999999,
+          "cpuMs": 1913.151,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1671.045204,
+          "cpuMs": 1791.05,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1662.934914999999,
+          "cpuMs": 1777.165,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1464.4848110000003,
+          "cpuMs": 1482.843,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        }
+      ],
+      "peakClientRssKiB": 424612,
+      "digest": "5d4459a4d993fd1b7922153722dbe1af5628cef8c63720cbc76f0faa99501b47"
+    },
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "unique-16384-large",
+      "rows": [
+        {
+          "ms": 1203.671689,
+          "cpuMs": 1331.937,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1248.2856359999996,
+          "cpuMs": 1295.119,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1274.0470029999997,
+          "cpuMs": 1366.19,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1251.9283920000007,
+          "cpuMs": 1287.087,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        },
+        {
+          "ms": 1342.2502639999993,
+          "cpuMs": 1435.267,
+          "calls": 164,
+          "bytesIn": 605355,
+          "bytesOut": 19578161
+        }
+      ],
+      "peakClientRssKiB": 467408,
+      "digest": "5d4459a4d993fd1b7922153722dbe1af5628cef8c63720cbc76f0faa99501b47"
+    },
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "clustered-16384",
+      "rows": [
+        {
+          "ms": 642.192634,
+          "cpuMs": 665.121,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 388.7359470000001,
+          "cpuMs": 445.316,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 344.00291900000025,
+          "cpuMs": 393.528,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 349.90031,
+          "cpuMs": 358.35,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 347.46705699999984,
+          "cpuMs": 369.186,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        }
+      ],
+      "peakClientRssKiB": 276724,
+      "digest": "72c2e4faa626bd331eaa1280a5b604d8b8c7c32ecd023be7f2355096d8902b74"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "clustered-16384",
+      "rows": [
+        {
+          "ms": 383.52199399999995,
+          "cpuMs": 430.616,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 410.1123359999999,
+          "cpuMs": 483.229,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 326.13456300000007,
+          "cpuMs": 376.548,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 316.10448700000006,
+          "cpuMs": 325.919,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 324.415176,
+          "cpuMs": 339.65,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        }
+      ],
+      "peakClientRssKiB": 284432,
+      "digest": "72c2e4faa626bd331eaa1280a5b604d8b8c7c32ecd023be7f2355096d8902b74"
+    },
+    {
+      "type": "result",
+      "mode": "auto",
+      "case": "clustered-16384",
+      "rows": [
+        {
+          "ms": 458.7186949999999,
+          "cpuMs": 498.387,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 402.624278,
+          "cpuMs": 475.012,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 642.8430380000002,
+          "cpuMs": 655.411,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 356.5210030000003,
+          "cpuMs": 368.664,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 331.472976,
+          "cpuMs": 344.169,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        }
+      ],
+      "peakClientRssKiB": 273040,
+      "digest": "72c2e4faa626bd331eaa1280a5b604d8b8c7c32ecd023be7f2355096d8902b74"
+    },
+    {
+      "type": "result",
+      "mode": "stock",
+      "case": "clustered-16384",
+      "rows": [
+        {
+          "ms": 572.297754,
+          "cpuMs": 636.023,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 396.63158799999997,
+          "cpuMs": 474.625,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 400.14469199999985,
+          "cpuMs": 456.395,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 366.3420259999998,
+          "cpuMs": 371.554,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        },
+        {
+          "ms": 409.8087150000001,
+          "cpuMs": 423.763,
+          "calls": 154,
+          "bytesIn": 569017,
+          "bytesOut": 4012147
+        }
+      ],
+      "peakClientRssKiB": 280312,
+      "digest": "72c2e4faa626bd331eaa1280a5b604d8b8c7c32ecd023be7f2355096d8902b74"
+    }
+  ]
+}

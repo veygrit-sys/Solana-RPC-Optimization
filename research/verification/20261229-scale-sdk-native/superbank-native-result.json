@@ -1,0 +1,321 @@
+{
+  "scope": "Official unmodified Superbank RPC v0.8.1 release process, actual localhost HTTP responses, native ClickHouse 26.1.2.11 official local DDL, synthetic immutable history rows inserted directly, no live ingestion, no cache tiers enabled, no signing, no external requests. Sequential 256-signature batches, seven alternating warm pairs, exact full status equality and independent slot/null/success oracle.",
+  "health": "ok",
+  "results": [
+    {
+      "distinct": 8,
+      "modes": {
+        "stock": {
+          "p50": 90.70536600000003,
+          "p95": 171.471538,
+          "calls": 8,
+          "bytes": 291680
+        },
+        "auto": {
+          "p50": 11.727985999999873,
+          "p95": 15.835945000000038,
+          "calls": 1,
+          "bytes": 1306
+        }
+      },
+      "ratio": 7.734095692133415,
+      "digest": "3be4cbd5cc1ee5268faaeed75698862f32b200de4a613420dda36f45d68663c3",
+      "rows": [
+        {
+          "stock": {
+            "ms": 89.43646600000002,
+            "calls": 8,
+            "bytes": 291680
+          },
+          "auto": {
+            "ms": 12.938428999999985,
+            "calls": 1,
+            "bytes": 1306
+          }
+        },
+        {
+          "auto": {
+            "ms": 11.444434000000001,
+            "calls": 1,
+            "bytes": 1306
+          },
+          "stock": {
+            "ms": 171.471538,
+            "calls": 8,
+            "bytes": 291680
+          }
+        },
+        {
+          "stock": {
+            "ms": 90.70536600000003,
+            "calls": 8,
+            "bytes": 291680
+          },
+          "auto": {
+            "ms": 15.835945000000038,
+            "calls": 1,
+            "bytes": 1306
+          }
+        },
+        {
+          "auto": {
+            "ms": 10.37291499999992,
+            "calls": 1,
+            "bytes": 1306
+          },
+          "stock": {
+            "ms": 76.87094400000001,
+            "calls": 8,
+            "bytes": 291680
+          }
+        },
+        {
+          "stock": {
+            "ms": 76.99046799999996,
+            "calls": 8,
+            "bytes": 291680
+          },
+          "auto": {
+            "ms": 10.791231999999923,
+            "calls": 1,
+            "bytes": 1306
+          }
+        },
+        {
+          "auto": {
+            "ms": 12.612021000000027,
+            "calls": 1,
+            "bytes": 1306
+          },
+          "stock": {
+            "ms": 101.30404299999998,
+            "calls": 8,
+            "bytes": 291680
+          }
+        },
+        {
+          "stock": {
+            "ms": 121.08178999999996,
+            "calls": 8,
+            "bytes": 291680
+          },
+          "auto": {
+            "ms": 11.727985999999873,
+            "calls": 1,
+            "bytes": 1306
+          }
+        }
+      ]
+    },
+    {
+      "distinct": 301,
+      "modes": {
+        "stock": {
+          "p50": 518.4005180000001,
+          "p95": 888.3687789999994,
+          "calls": 8,
+          "bytes": 313420
+        },
+        "auto": {
+          "p50": 112.3209710000001,
+          "p95": 209.00043299999925,
+          "calls": 2,
+          "bytes": 46208
+        }
+      },
+      "ratio": 4.615349327776019,
+      "digest": "27d07cdf8ad8cb7bece3fc472bef31c7d201f579d7e6038d4e686ca3423b847c",
+      "rows": [
+        {
+          "stock": {
+            "ms": 518.4005180000001,
+            "calls": 8,
+            "bytes": 313420
+          },
+          "auto": {
+            "ms": 112.3209710000001,
+            "calls": 2,
+            "bytes": 46208
+          }
+        },
+        {
+          "auto": {
+            "ms": 106.54214899999988,
+            "calls": 2,
+            "bytes": 46208
+          },
+          "stock": {
+            "ms": 510.12887699999965,
+            "calls": 8,
+            "bytes": 313428
+          }
+        },
+        {
+          "stock": {
+            "ms": 409.0238260000001,
+            "calls": 8,
+            "bytes": 313436
+          },
+          "auto": {
+            "ms": 73.62058400000024,
+            "calls": 2,
+            "bytes": 46212
+          }
+        },
+        {
+          "auto": {
+            "ms": 80.55539799999997,
+            "calls": 2,
+            "bytes": 46212
+          },
+          "stock": {
+            "ms": 386.12732000000005,
+            "calls": 8,
+            "bytes": 313436
+          }
+        },
+        {
+          "stock": {
+            "ms": 888.3687789999994,
+            "calls": 8,
+            "bytes": 313436
+          },
+          "auto": {
+            "ms": 129.12177599999995,
+            "calls": 2,
+            "bytes": 46212
+          }
+        },
+        {
+          "auto": {
+            "ms": 190.0111109999998,
+            "calls": 2,
+            "bytes": 46212
+          },
+          "stock": {
+            "ms": 637.7763050000003,
+            "calls": 8,
+            "bytes": 313436
+          }
+        },
+        {
+          "stock": {
+            "ms": 571.3427970000002,
+            "calls": 8,
+            "bytes": 313436
+          },
+          "auto": {
+            "ms": 209.00043299999925,
+            "calls": 2,
+            "bytes": 46212
+          }
+        }
+      ]
+    },
+    {
+      "distinct": 2048,
+      "modes": {
+        "stock": {
+          "p50": 414.07840699999997,
+          "p95": 514.5146750000004,
+          "calls": 8,
+          "bytes": 312261
+        },
+        "auto": {
+          "p50": 379.4738099999995,
+          "p95": 456.39544099999875,
+          "calls": 8,
+          "bytes": 312261
+        }
+      },
+      "ratio": 1.0911910020878661,
+      "digest": "27d07cdf8ad8cb7bece3fc472bef31c7d201f579d7e6038d4e686ca3423b847c",
+      "rows": [
+        {
+          "stock": {
+            "ms": 414.07840699999997,
+            "calls": 8,
+            "bytes": 312261
+          },
+          "auto": {
+            "ms": 393.0478440000006,
+            "calls": 8,
+            "bytes": 312261
+          }
+        },
+        {
+          "auto": {
+            "ms": 454.7039080000004,
+            "calls": 8,
+            "bytes": 312261
+          },
+          "stock": {
+            "ms": 425.6191510000008,
+            "calls": 8,
+            "bytes": 312261
+          }
+        },
+        {
+          "stock": {
+            "ms": 431.57184899999993,
+            "calls": 8,
+            "bytes": 312261
+          },
+          "auto": {
+            "ms": 456.39544099999875,
+            "calls": 8,
+            "bytes": 312261
+          }
+        },
+        {
+          "auto": {
+            "ms": 379.4738099999995,
+            "calls": 8,
+            "bytes": 312261
+          },
+          "stock": {
+            "ms": 514.5146750000004,
+            "calls": 8,
+            "bytes": 312261
+          }
+        },
+        {
+          "stock": {
+            "ms": 317.9506170000004,
+            "calls": 8,
+            "bytes": 312261
+          },
+          "auto": {
+            "ms": 275.01267000000007,
+            "calls": 8,
+            "bytes": 312261
+          }
+        },
+        {
+          "auto": {
+            "ms": 280.98763900000085,
+            "calls": 8,
+            "bytes": 312261
+          },
+          "stock": {
+            "ms": 252.80181000000084,
+            "calls": 8,
+            "bytes": 312261
+          }
+        },
+        {
+          "stock": {
+            "ms": 254.94142900000043,
+            "calls": 8,
+            "bytes": 312261
+          },
+          "auto": {
+            "ms": 274.26766099999986,
+            "calls": 8,
+            "bytes": 312261
+          }
+        }
+      ]
+    }
+  ]
+}
