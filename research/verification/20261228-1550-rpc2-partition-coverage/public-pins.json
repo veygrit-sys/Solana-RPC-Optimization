@@ -1,0 +1,136 @@
+[
+  {
+    "repo": "specs",
+    "h": "54d880281736fa45e0d8f3c87a4c87a5f6161447",
+    "branch": "main",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha": "a4aaa9794ce7e2f7f4dd9d0794078d7fd7991f6c"
+      },
+      {
+        "path": "README.md",
+        "sha": "f3369ca7266d0bc139c2364c9fe15abec2bb25be"
+      },
+      {
+        "path": "methods/http/getAccountInfo.md",
+        "sha": "d19a0ef555dcb2d3cd5cdec901530ab64094e5b4"
+      },
+      {
+        "path": "methods/http/getAccountInfo.yaml",
+        "sha": "4e43952cbbbb62a7f54020a8e7aa75376197a87d"
+      },
+      {
+        "path": "methods/http/getBalance.md",
+        "sha": "b88ea2eb5d32b04d672b7d3bab120904bf09784d"
+      },
+      {
+        "path": "methods/http/getBalance.yaml",
+        "sha": "b20387946f99294a2987e611062f3db0dea9b818"
+      }
+    ],
+    "docs": [
+      {
+        "p": "LICENSE",
+        "front": "MIT License\n\nCopyright (c) 2026 Solana RPC specs contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to wh"
+      },
+      {
+        "p": "README.md",
+        "front": "# Solana RPC Specs\n\nImplementation-independent specification of the Solana JSON-RPC API.\n\nThe baseline is the Agave RPC implementation; the spec additionally records\nhow other implementations (cloudbreak, richat, superbank) support or deviate from\nstandard behavior, MDN-compatibility-table style. Vendor-specific extensions\nare NOT specced here — they enter the standard via the RFC process\n(see [GOVERNANCE.md](GOVERNA"
+      },
+      {
+        "p": "methods/http/getBalance.md",
+        "front": "# getBalance\n\nReturns the lamport balance of the account at the given address, read at the\nrequested commitment level.\n\n## Semantics\n\n- A nonexistent account returns `value: 0` with a normal context — it is\n  **not** an error and **not** `null`.\n- `minContextSlot` sets the minimum slot the request may be evaluated at; if"
+      },
+      {
+        "p": "methods/http/getBalance.yaml",
+        "front": "name: getBalance\nstatus: standard\nsummary: Returns the lamport balance of the account at the given address.\nparams:\n  - name: pubkey\n    required: true\n    summary: Address of the account to query.\n    schema: { $ref: '#/components/schemas/Pubkey' }\n  - name: config\n    required: false"
+      }
+    ]
+  },
+  {
+    "repo": "cloudbreak",
+    "h": "e4d8bc08f74ac576af782337a0d07f6ef573e674",
+    "branch": "main",
+    "license": "AGPL-3.0",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha": "19bae35887757f088b6c6bbad90a7dbc8791f641"
+      },
+      {
+        "path": "README.md",
+        "sha": "56fd2e74412609dcc9e464408cf027777852d5d4"
+      },
+      {
+        "path": "crates/api/src/db/getAccountInfo.sql",
+        "sha": "147d4a08d07939660ff0a00394e5c49ab7b14760"
+      },
+      {
+        "path": "crates/api/src/db/getAccountInfoWithMintData.sql",
+        "sha": "fa5a7881cdc0d668a2c05ee8b253b12fdc327f6b"
+      },
+      {
+        "path": "crates/api/src/db/getBalance.sql",
+        "sha": "a8b0937bd88f72be99e934794ee2f6fd8832b2a6"
+      },
+      {
+        "path": "crates/api/src/methods/get_account_info.rs",
+        "sha": "a7ef9d44ed64bd16dab67f573de07089ab0a8d82"
+      },
+      {
+        "path": "crates/api/src/methods/get_balance.rs",
+        "sha": "618533b8320b31a43ef63695a878acfe0add2985"
+      }
+    ],
+    "docs": [
+      {
+        "p": "LICENSE",
+        "front": "                    GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\nCopyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\nEveryone is permitted to copy and distribute verbatim copies\nof this license document, but changing it is not allowed.\n\n                            Preamble\n\nThe GNU Affero General Public License is a free, copyleft license for"
+      },
+      {
+        "p": "README.md",
+        "front": "# Cloudbreak\n\n[![CI](https://github.com/solana-rpc/cloudbreak/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/solana-rpc/cloudbreak/actions/workflows/ci.yml)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/solana-rpc/cloudbreak/badge)](https://scorecard.dev/viewer/?uri=github.com/solana-rpc/cloudbreak)\n\nCloudbreak is a Postgres-backed Solana RPC implementation focused on servin"
+      },
+      {
+        "p": "crates/api/src/db/getBalance.sql",
+        "front": "-- SPDX-License-Identifier: AGPL-3.0-only\n/*\n * Copyright 2025-2026 Triton One Limited. All rights reserved.\n */\n\n-- $1 = pubkey (bytea)\n-- $2 = slot bound, or NULL to read the slot at commitment $3 from the slots table.\n--      No row when the bound is NULL, so a missing slots entry answers no rows.\nWITH latest_slot AS (\n    SELECT slot"
+      },
+      {
+        "p": "crates/api/src/methods/get_account_info.rs",
+        "front": "// SPDX-License-Identifier: AGPL-3.0-only\n/*\n * Copyright 2025-2026 Triton One Limited. All rights reserved.\n */\n\nuse solana_account::AccountSharedData;\nuse solana_account_decoder::parse_account_data::AccountAdditionalDataV3;\nuse solana_account_decoder::{UiAccountEncoding, encode_ui_account};\nuse solana_account_decoder_client_types::UiAccount;\nuse solana_pubkey::Pubkey;"
+      },
+      {
+        "p": "crates/api/src/methods/get_balance.rs",
+        "front": "// SPDX-License-Identifier: AGPL-3.0-only\n/*\n * Copyright 2025-2026 Triton One Limited. All rights reserved.\n */\n\nuse cloudbreak_core::modules::processed::ProcessedAccount;\nuse sea_orm::sqlx::Row;\nuse sea_orm::sqlx::{self};\nuse solana_pubkey::Pubkey;\nuse solana_rpc_client_api::config::RpcContextConfig;"
+      }
+    ]
+  },
+  {
+    "repo": "superbank",
+    "h": "433317cf68f5dcbf962f43f47b67cf9038f0cbb4",
+    "branch": "main",
+    "license": "AGPL-3.0",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+      },
+      {
+        "path": "README.md",
+        "sha": "a19f1a47c5c94e47fae0fdb458322123c905f39e"
+      }
+    ],
+    "docs": [
+      {
+        "p": "LICENSE",
+        "front": "                    GNU AFFERO GENERAL PUBLIC LICENSE\n                       Version 3, 19 November 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU Affero General Public License is a free, copyleft license for"
+      },
+      {
+        "p": "README.md",
+        "front": "<div align=\"center\">\n\n<h1>\n  <img width=\"220\" alt=\"Superbank\" src=\"./docs/assets/superbank.png\" />\n  <br/>Superbank\n</h1>\n\n[![CI](https://github.com/solana-rpc/superbank/actions/workflows/ci.yml/badge.svg)](https://github.com/solana-rpc/superbank/actions/workflows/ci.yml)\n\nIngest Solana ledger data into ClickHouse and serve Solana-compatible JSON-RPC from that data."
+      }
+    ]
+  }
+]

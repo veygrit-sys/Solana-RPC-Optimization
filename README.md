@@ -31,3 +31,7 @@ Private research package for internal review before any grant application. All e
 
 ## Current priority (2026-12-28)
 [RPC 2.0 roadmap and research evidence](RPC2-ROADMAP.md) supersedes the original narrow optimization scope; original results remain valid only for their stated fixtures. `python3 rpc2_guard.py` checks ambiguous missing/zero handling. 96 synthetic cases + 10 boundary checks; no native performance or Lean claim for this new model.
+
+### RPC 2.0 semantic gate (28 December 2026 JST)
+
+R2-05/R2-07: 30,720 synthetic comparisons on a trusted, fixed bank view, including ambiguous zero, null, and an error with an independently complete partition manifest. This is partial semantic evidence. Official runtime, Lean refinement and native performance are still open. [Reproduction and fixed provenance](research/verification/20261228-1550-rpc2-partition-coverage/README.md).

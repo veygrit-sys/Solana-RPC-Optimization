@@ -39,3 +39,7 @@ Additional bounded evidence: `python3 rpc2_guard.py` passed 96 synthetic fixture
 - Native Agave and SDK comparisons, authenticated fixed-view semantics, durable recovery, actual data testing and proof-to-implementation refinement remain open.
 
 No overlapping funded hours across proposals. Scope, rate, applicant eligibility, rights, sponsor review and application visibility must be resolved before any submission. Internal funding target only. See ROADMAP.md for work sequencing.
+
+### RPC 2.0 progress evidence (28 December 2026 JST)
+
+The independent fixture passed 30,720 bounded comparisons. Coverage of the true bank, actual Cloudbreak behavior, Lean refinement and native performance remain acceptance work. USD 30,000 remains the proposed total. [Evidence and source revision](../research/verification/20261228-1550-rpc2-partition-coverage/README.md).
