@@ -51,3 +51,5 @@ Synthetic JSON-body byte counts include a one-record negative case. [Fixed evide
 - 2026-12-28 [R2-08 提供者を重複排除した観測一致](research/verification/20261228-2050-rpc2-source-corroboration/README.md) を受領。
 
 [R2-08の同一ビュー確定境界](research/verification/20261228-2150-rpc2-terminal-corroboration/README.md)。固定担当の合成検証。
+
+[R2-08 ビュー切替の限定証拠](research/verification/20261228-2250-rpc2-view-rollover/README.md)。
