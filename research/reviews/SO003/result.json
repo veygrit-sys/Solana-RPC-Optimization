@@ -1,0 +1,5 @@
+{
+  "conditions": 4096,
+  "large_domain_positions_per_case": 1000000,
+  "missing_start": 252250
+}

@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{fontspec,xeCJK}
+\setCJKmainfont{Noto Serif CJK JP}
+\usepackage{booktabs,hyperref}
+\hypersetup{hidelinks}
+\date{2026-12-28}
+\title{Fixed-view Solana RPC coalescing and exact positional reconstruction}
+\author{Veygrit research}
+\begin{document}\maketitle
+\begin{abstract}
+This private, preliminary research report consolidates the existing synthetic model and archived measurements. It studies safe request coalescing under a trusted fixed view, not production RPC acceleration.
+\end{abstract}
+\section{Problem and method}
+A request sequence may contain repeated accounts. Group positions by the full key (slot, branch, source, account), request each distinct key once in batches of at most 100 addresses, and scatter the response to the original positions. The view identity must be trusted independently; a slot alone is insufficient. Preserve null versus present empty data and reject inconsistent response views, counts or identities.
+\section{Conditional correctness}
+Assume the response for each full key is deterministic within the fixed view and the batch response matches each requested key. Every original position maps to exactly one distinct key; scattering its value reproduces the per-position direct query. The proof is conditional on the stated response contract and does not establish validator consistency. The written projection proof and historical Lean Frontier/Slot checks are included separately; they do not constitute a verified refinement of the runtime.
+\section{Results}
+\begin{tabular}{lr}
+\toprule Evidence & Count\\\midrule
+Original sequence checks & 5,461\\
+Paired observations & 10,960\\
+Projection comparisons & 28,640\\
+Projection mismatches & 0\\
+Incorrect account-only comparisons & 324\\
+Inconsistent batch responses rejected & 10\\
+\bottomrule
+\end{tabular}
+
+The archived CPU-only adaptive projection ratios were 8.208x (repeated), 0.961x (unique), and 1.024x (mixed). Fixed caching yielded 21.099x, 0.929x and 0.999x respectively. Peak RSS remained 14,336 KiB. Computed requests in three synthetic configurations changed from 21 to 1, 4 and 21, respectively. No network-latency or memory-saving claim follows. Test suites overlap and counts must not be summed as distinct cases.
+\section{Limits and next steps}
+Validate trusted view construction and fork behavior against a pinned local validator with no real funds; compare matched semantics including JSON encoding, latency distributions, nulls, and adversarial responses. Prove runtime refinement and recovery conditions, and publish only after approval. This report is not peer reviewed and neither a grant award nor a production deployment.
+\section{Reproduction and sources}
+Run the Python standard-library scripts listed in Resume.md. Archived data and source Git blobs are indexed in PROVENANCE.tsv. Original source: \texttt{Solana-Systems-Research}, commit \texttt{c4144284ddf8f9a15b1859f7446c9ada4169f204}. RPC specification: \url{https://solana.com/developers/docs/rpc/http/getmultipleaccounts}. Agave source pin: \texttt{f38fae587587ac14bff370ee8dd7155e4ebfa56b}, Apache-2.0. See SOURCES.md.
+\end{document}

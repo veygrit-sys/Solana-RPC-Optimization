@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{fontspec,xeCJK}
+\setCJKmainfont{Noto Serif CJK JP}
+\usepackage{booktabs,hyperref}
+\hypersetup{hidelinks}
+\date{2026-12-28}
+\title{Solana RPCの固定ビュー集約と応答の位置別厳密復元}
+\author{Veygrit research}
+\begin{document}\maketitle
+\begin{abstract}
+既存の合成モデルと保存済み測定をまとめた非公開の予備報告である。信頼できる固定ビューを前提とする照会集約を対象とし、本番RPCの高速化を実証するものではない。
+\end{abstract}
+\section{問題設定と方法}
+照会列には重複するアカウントが存在し得る。スロット、分岐、情報源、アカウントを全て含むキーで位置を集約し、異なるキーを最大100アドレスずつ照会する。結果を元の各位置に復元する。ビューの信頼性は独立に確認する必要があり、スロットだけでは不十分である。nullと空データを区別し、ビュー・件数・識別子の相違を拒否する。
+\section{条件付き正当性}
+固定ビュー内で各完全キーの応答が決定的であり、バッチ応答が各要求キーに対応すると仮定する。元の各位置はただ一つの異なるキーに対応するため、その値を復元すれば個別照会の結果に一致する。この議論は応答契約に条件付けられ、バリデータの整合性は証明しない。射影の記述証明、既存LeanのFrontier・Slotの検証記録は別途収録したが、実装との完全な対応証明ではない。
+\section{結果}
+\begin{tabular}{lr}
+\toprule 検証内容 & 件数\\\midrule
+元の照会列検証 & 5,461\\
+対照モデル観測 & 10,960\\
+射影比較 & 28,640\\
+射影不一致 & 0\\
+アカウントのみのキーの誤り & 324\\
+不整合バッチ応答の拒否 & 10\\
+\bottomrule
+\end{tabular}
+
+既存のCPU単体測定では、適応型の比率は反復8.208倍、一意0.961倍、混合1.024倍。固定型は21.099倍、0.929倍、0.999倍。ピークRSSは14,336 KiBで不変。合成3条件の計算上の照会件数は21から1、4、21へ変化した。ネットワーク遅延及びメモリ削減の実測ではない。各試験には重複があり、個別件数として足し合わせない。
+\section{限界と次の研究}
+実資金を使わず固定バージョンのローカルバリデータで信頼できるビュー、分岐、JSON入出力、遅延分布、null、不整合応答を同条件比較する。実装対応と復旧条件を証明し、公開は承認後とする。本報告は査読済み論文ではなく、助成採択や本番導入を表さない。
+\section{再現と出典}
+Resume.mdに記載したPython標準ライブラリの試験を実行する。元の記録とGit blobの対応はPROVENANCE.tsvを参照。研究元はSolana-Systems-Research、commit \texttt{c4144284ddf8f9a15b1859f7446c9ada4169f204}。RPC仕様：\url{https://solana.com/developers/docs/rpc/http/getmultipleaccounts}。Agave参照commit \texttt{f38fae587587ac14bff370ee8dd7155e4ebfa56b}（Apache-2.0）。SOURCES.md参照。
+\end{document}

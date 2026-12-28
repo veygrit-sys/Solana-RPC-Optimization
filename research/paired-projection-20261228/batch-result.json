@@ -1,0 +1,24 @@
+{
+  "boundary": "synthetic trusted frozen view, ordered values; no native RPC",
+  "cohorts": {
+    "duplicate": {
+      "deduplicated_batch_requests": 1,
+      "input_rows": 2048,
+      "standard_batch_requests": 21
+    },
+    "mixed": {
+      "deduplicated_batch_requests": 4,
+      "input_rows": 2048,
+      "standard_batch_requests": 21
+    },
+    "unique": {
+      "deduplicated_batch_requests": 21,
+      "input_rows": 2048,
+      "standard_batch_requests": 21
+    }
+  },
+  "exhaustive_sequences": 5461,
+  "large_cases": 3,
+  "mismatches": 0,
+  "rejected_wrong_replies": 10
+}

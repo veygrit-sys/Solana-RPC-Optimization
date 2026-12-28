@@ -1,0 +1,8 @@
+python3 -B lab.py
+{"project": "Solana-Systems-Research", "cases": 5461, "python": "3.12.16", "mismatches": 0}
+python3 -B research/reviews/SO001/resume.py
+{"cases": 13970, "max_cursor_loses_gap": 69063}
+python3 -B research/reviews/SO002/check.py
+{"conditions": 768, "maximum_only_false_progress": 720}
+python3 -B research/reviews/SO007/slot.py
+{"cases": 4665, "accepted": 132, "floor_only_extra": 2420}

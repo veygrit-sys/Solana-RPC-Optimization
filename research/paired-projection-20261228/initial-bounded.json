@@ -1,0 +1,83 @@
+{
+  "capacity": 64,
+  "cohorts": {
+    "early-only": {
+      "bounded": {
+        "evaluations": 1928,
+        "median_ns": 9342949,
+        "output_digest": "8c5a06faada764006c0e3d220d29257f0487dea06590d43b72e35af08223882e",
+        "p95_ns": 11334274,
+        "peak_rss_kib": 14208,
+        "rows": 2048,
+        "samples": 63
+      },
+      "direct": {
+        "evaluations": 2048,
+        "median_ns": 9122186,
+        "output_digest": "8c5a06faada764006c0e3d220d29257f0487dea06590d43b72e35af08223882e",
+        "p95_ns": 13953121,
+        "peak_rss_kib": 14208,
+        "rows": 2048,
+        "samples": 63
+      },
+      "median_speedup": 0.976
+    },
+    "skew": {
+      "bounded": {
+        "evaluations": 8,
+        "median_ns": 455188,
+        "output_digest": "47c5d163f0c25564e4a9c11b4aa853981d4e9804d2e31fbc5a542b222fda8eee",
+        "p95_ns": 633747,
+        "peak_rss_kib": 14208,
+        "rows": 2048,
+        "samples": 63
+      },
+      "direct": {
+        "evaluations": 2048,
+        "median_ns": 9815211,
+        "output_digest": "47c5d163f0c25564e4a9c11b4aa853981d4e9804d2e31fbc5a542b222fda8eee",
+        "p95_ns": 11964548,
+        "peak_rss_kib": 14208,
+        "rows": 2048,
+        "samples": 63
+      },
+      "median_speedup": 21.563
+    },
+    "unique": {
+      "bounded": {
+        "evaluations": 2048,
+        "median_ns": 10645126,
+        "output_digest": "6759c445e49c54ebbfe1916da954dfec1e3f2f8195dcd660ada0f65ccc8fef37",
+        "p95_ns": 13973582,
+        "peak_rss_kib": 14208,
+        "rows": 2048,
+        "samples": 63
+      },
+      "direct": {
+        "evaluations": 2048,
+        "median_ns": 9401778,
+        "output_digest": "6759c445e49c54ebbfe1916da954dfec1e3f2f8195dcd660ada0f65ccc8fef37",
+        "p95_ns": 11092631,
+        "peak_rss_kib": 14208,
+        "rows": 2048,
+        "samples": 63
+      },
+      "median_speedup": 0.883
+    }
+  },
+  "environment": {
+    "cpu": "",
+    "cpus": 9,
+    "machine": "x86_64",
+    "python": "3.12.16",
+    "system": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "repeats": 3,
+  "samples_each": 21,
+  "verification": {
+    "case_inputs": 10960,
+    "comparisons": 14800,
+    "incorrect_account_only": 324,
+    "mismatches": 0
+  }
+}

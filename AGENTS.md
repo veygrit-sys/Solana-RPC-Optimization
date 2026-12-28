@@ -1,0 +1,2 @@
+# Private submission preparation
+Use free local synthetic inputs and permitted public read-only references. Preserve provenance and source commits. Do not sign, transfer funds, issue tokens, deploy, publish, apply externally, access secrets or use paid CI. Do not count repeated observations as independent research problems. Keep benchmark conditions, failed cases and proof boundaries explicit. Verify current private visibility, HEAD and instructions before edits.
