@@ -1,4 +1,4 @@
-# Fixed-view Solana RPC request coalescing and exact response reconstruction
+# Solana RPC 2.0 migration: safe read optimization and compatibility verification
 
 An SDK-compatible public-good research harness for fixed-view batch planning, positional reconstruction, null/empty distinction, and gap-safe recovery. Solana-specific constraints include the 100-address RPC limit and view identity across slots and forks.
 
@@ -28,3 +28,6 @@ Private research package for internal review before any grant application. All e
 - [Gap-safe recovery](research/reviews/SO001.md)
 - [Slot check and its counterexample](research/reviews/SO007.md)
 - [English research report](papers/Solana_RPC_EN.pdf) · [Japanese research report](papers/Solana_RPC_JA.pdf) · [LaTeX EN](papers/Solana_RPC_EN.tex) · [LaTeX JA](papers/Solana_RPC_JA.tex)
+
+## Current priority (2026-12-28)
+[RPC 2.0 roadmap and research evidence](RPC2-ROADMAP.md) supersedes the original narrow optimization scope; original results remain valid only for their stated fixtures. `python3 rpc2_guard.py` checks ambiguous missing/zero handling. 96 synthetic cases + 10 boundary checks; no native performance or Lean claim for this new model.
