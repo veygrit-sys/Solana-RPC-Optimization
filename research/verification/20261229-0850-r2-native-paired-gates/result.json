@@ -1,0 +1,40 @@
+{
+  "source_commit": "d6d96f4afd4ff212f7f186450052ee1d706a3510",
+  "source_blob": "6d50930de8238dbc40257c7fbd41f8334554bbdd",
+  "source_path": "research/verification/20261229-scale-sdk-native/superbank-native-result.json",
+  "measurements": [
+    {
+      "distinct": 8,
+      "pairs": 7,
+      "min_ratio": 5.7278151698556545,
+      "bands": [
+        7,
+        7
+      ],
+      "max_ms_auto": 15.835945000000038,
+      "max_ms_stock": 171.471538
+    },
+    {
+      "distinct": 301,
+      "pairs": 7,
+      "min_ratio": 2.7336919297196016,
+      "bands": [
+        7,
+        0
+      ],
+      "max_ms_auto": 209.00043299999925,
+      "max_ms_stock": 888.3687789999994
+    },
+    {
+      "distinct": 2048,
+      "pairs": 7,
+      "min_ratio": 0.899690146156216,
+      "bands": [
+        0,
+        0
+      ],
+      "max_ms_auto": 456.39544099999875,
+      "max_ms_stock": 514.5146750000004
+    }
+  ]
+}
