@@ -1,0 +1,7 @@
+{
+  "PENDING": 18144,
+  "INSUFFICIENT": 408,
+  "CORROBORATED": 792,
+  "CONFLICT": 11376,
+  "threshold_counterexamples": 1440
+}
