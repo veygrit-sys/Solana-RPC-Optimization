@@ -43,3 +43,7 @@ No overlapping funded hours across proposals. Scope, rate, applicant eligibility
 ### RPC 2.0 progress evidence (28 December 2026 JST)
 
 The independent fixture passed 30,720 bounded comparisons. Coverage of the true bank, actual Cloudbreak behavior, Lean refinement and native performance remain acceptance work. USD 30,000 remains the proposed total. [Evidence and source revision](../research/verification/20261228-1550-rpc2-partition-coverage/README.md).
+
+### R2-02 / R2-07 evidence update
+
+A same-index SQLite comparison validates the bounded historical-account lookup against an independent reference. The experiment records the RSS and unchanged output-byte limits. Cloudbreak/PostgreSQL and native acceptance targets remain milestones. [Evidence](../research/verification/20261228-1650-rpc2-indexed-as-of/README.md).

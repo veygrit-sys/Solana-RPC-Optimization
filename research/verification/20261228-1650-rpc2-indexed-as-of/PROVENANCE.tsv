@@ -1,0 +1,6 @@
+source_commit	path	git_blob
+3cf7acb3d8cf45c246add458ad34dff8b51172fc	research/verification/20261228-1650-rpc2-indexed-as-of/README.md	0d7c2d941fe3ee57fcb2b50240e85ac159d130a7
+3cf7acb3d8cf45c246add458ad34dff8b51172fc	research/verification/20261228-1650-rpc2-indexed-as-of/check.py	3a1f6a319bf5ed8c2e4c15695d32e10e84b55b19
+3cf7acb3d8cf45c246add458ad34dff8b51172fc	research/verification/20261228-1650-rpc2-indexed-as-of/result.json	42876431671c22f312da135dd937e6925a04fd33
+3cf7acb3d8cf45c246add458ad34dff8b51172fc	research/verification/20261228-1650-rpc2-indexed-as-of/lab.log	669aa63be9fda079b3adc063d821303c3078cc2a
+3cf7acb3d8cf45c246add458ad34dff8b51172fc	research/verification/20261228-1650-rpc2-indexed-as-of/guard.log	c61ef5b19c0e3a519638ff9eb7df4b05dec141b0

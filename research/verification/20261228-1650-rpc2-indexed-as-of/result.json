@@ -1,0 +1,267 @@
+{
+  "bounded": 3840,
+  "max_rss_KiB": {
+    "seek": 15872,
+    "window": 16000
+  },
+  "med_ms": {
+    "seek": 25.024059003044385,
+    "window": 76.87628299754579
+  },
+  "samples": [
+    {
+      "bytes": 159997,
+      "mode": "window",
+      "ms": 84.70811000006506,
+      "plan": [
+        "CO-ROUTINE (subquery-1)",
+        "CO-ROUTINE (subquery-3)",
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)",
+        "SCAN (subquery-3)",
+        "SCAN (subquery-1)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 16000,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "seek",
+      "ms": 28.386095000314526,
+      "plan": [
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 15872,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "seek",
+      "ms": 25.048324998351745,
+      "plan": [
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 15872,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "window",
+      "ms": 72.64195899915649,
+      "plan": [
+        "CO-ROUTINE (subquery-1)",
+        "CO-ROUTINE (subquery-3)",
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)",
+        "SCAN (subquery-3)",
+        "SCAN (subquery-1)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 16000,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "window",
+      "ms": 65.58461299573537,
+      "plan": [
+        "CO-ROUTINE (subquery-1)",
+        "CO-ROUTINE (subquery-3)",
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)",
+        "SCAN (subquery-3)",
+        "SCAN (subquery-1)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 16000,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "seek",
+      "ms": 25.024059003044385,
+      "plan": [
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 15872,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "seek",
+      "ms": 27.182006000657566,
+      "plan": [
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 15872,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "window",
+      "ms": 75.32976599759422,
+      "plan": [
+        "CO-ROUTINE (subquery-1)",
+        "CO-ROUTINE (subquery-3)",
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)",
+        "SCAN (subquery-3)",
+        "SCAN (subquery-1)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 16000,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "window",
+      "ms": 78.87039100023685,
+      "plan": [
+        "CO-ROUTINE (subquery-1)",
+        "CO-ROUTINE (subquery-3)",
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)",
+        "SCAN (subquery-3)",
+        "SCAN (subquery-1)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 16000,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "seek",
+      "ms": 28.40295000351034,
+      "plan": [
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 15872,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "seek",
+      "ms": 22.417895001126453,
+      "plan": [
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 15872,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "window",
+      "ms": 84.93809799983865,
+      "plan": [
+        "CO-ROUTINE (subquery-1)",
+        "CO-ROUTINE (subquery-3)",
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)",
+        "SCAN (subquery-3)",
+        "SCAN (subquery-1)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 16000,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "window",
+      "ms": 76.87628299754579,
+      "plan": [
+        "CO-ROUTINE (subquery-1)",
+        "CO-ROUTINE (subquery-3)",
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)",
+        "SCAN (subquery-3)",
+        "SCAN (subquery-1)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 16000,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "seek",
+      "ms": 23.608017996593844,
+      "plan": [
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 15872,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "seek",
+      "ms": 22.371580998878926,
+      "plan": [
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 15872,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "window",
+      "ms": 71.35972799733281,
+      "plan": [
+        "CO-ROUTINE (subquery-1)",
+        "CO-ROUTINE (subquery-3)",
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)",
+        "SCAN (subquery-3)",
+        "SCAN (subquery-1)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 16000,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "window",
+      "ms": 80.83265700406628,
+      "plan": [
+        "CO-ROUTINE (subquery-1)",
+        "CO-ROUTINE (subquery-3)",
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)",
+        "SCAN (subquery-3)",
+        "SCAN (subquery-1)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 16000,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    },
+    {
+      "bytes": 159997,
+      "mode": "seek",
+      "ms": 22.463590001279954,
+      "plan": [
+        "SEARCH account USING PRIMARY KEY (bank=? AND address=? AND slot<?)"
+      ],
+      "queries": 10000,
+      "rows": 48000,
+      "rss_KiB": 15872,
+      "sha256": "18dced1f35ed62e2bf24599fd12228ab6c80a7b1057a40b368e071fe613e5aed"
+    }
+  ],
+  "sqlite": "3.55.0",
+  "tombstone_counterexample": true
+}

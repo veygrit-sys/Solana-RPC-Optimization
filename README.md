@@ -35,3 +35,7 @@ Private research package for internal review before any grant application. All e
 ### RPC 2.0 semantic gate (28 December 2026 JST)
 
 R2-05/R2-07: 30,720 synthetic comparisons on a trusted, fixed bank view, including ambiguous zero, null, and an error with an independently complete partition manifest. This is partial semantic evidence. Official runtime, Lean refinement and native performance are still open. [Reproduction and fixed provenance](research/verification/20261228-1550-rpc2-partition-coverage/README.md).
+
+### R2-02 / R2-07 fixed-view indexed lookup
+
+A synthetic SQLite comparison preserves the newest tombstone. The full-output benchmark and negative cases are documented in [the source-pinned evidence](research/verification/20261228-1650-rpc2-indexed-as-of/README.md). Official runtime, end-to-end performance and Lean are open.
