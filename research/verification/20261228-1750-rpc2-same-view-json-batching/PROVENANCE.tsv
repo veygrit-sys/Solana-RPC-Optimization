@@ -1,0 +1,7 @@
+source_commit	path	git_blob
+d4cc272fc51bd49730341fcb51a2374f54406f15	research/verification/20261228-1750-rpc2-same-view-json-batching/README.md	15f42d33c961cae3a11e21e92fdc7604dbcdff3a
+d4cc272fc51bd49730341fcb51a2374f54406f15	research/verification/20261228-1750-rpc2-same-view-json-batching/check.py	88fae8f64a85b55e1298002e208e6af18ecdc18f
+d4cc272fc51bd49730341fcb51a2374f54406f15	research/verification/20261228-1750-rpc2-same-view-json-batching/result.json	57c9a36fe1d1c9be0b6136cfc2f0585416f38e98
+d4cc272fc51bd49730341fcb51a2374f54406f15	research/verification/20261228-1750-rpc2-same-view-json-batching/public-pins.json	679545e44ce3c05c4d5a34245e354e4c4e86fe97
+d4cc272fc51bd49730341fcb51a2374f54406f15	research/verification/20261228-1750-rpc2-same-view-json-batching/guard.log	c61ef5b19c0e3a519638ff9eb7df4b05dec141b0
+d4cc272fc51bd49730341fcb51a2374f54406f15	research/verification/20261228-1750-rpc2-same-view-json-batching/lab.log	669aa63be9fda079b3adc063d821303c3078cc2a

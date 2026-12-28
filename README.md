@@ -39,3 +39,7 @@ R2-05/R2-07: 30,720 synthetic comparisons on a trusted, fixed bank view, includi
 ### R2-02 / R2-07 fixed-view indexed lookup
 
 A synthetic SQLite comparison preserves the newest tombstone. The full-output benchmark and negative cases are documented in [the source-pinned evidence](research/verification/20261228-1650-rpc2-indexed-as-of/README.md). Official runtime, end-to-end performance and Lean are open.
+
+### R2-06 same-view batching
+
+Synthetic JSON-body byte counts include a one-record negative case. [Fixed evidence](research/verification/20261228-1750-rpc2-same-view-json-batching/README.md). The official runtime and end-to-end performance are still open.

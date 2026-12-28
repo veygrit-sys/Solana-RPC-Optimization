@@ -47,3 +47,7 @@ The independent fixture passed 30,720 bounded comparisons. Coverage of the true 
 ### R2-02 / R2-07 evidence update
 
 A same-index SQLite comparison validates the bounded historical-account lookup against an independent reference. The experiment records the RSS and unchanged output-byte limits. Cloudbreak/PostgreSQL and native acceptance targets remain milestones. [Evidence](../research/verification/20261228-1650-rpc2-indexed-as-of/README.md).
+
+### R2-06 incremental evidence
+
+A same-view model measured JSON payload and method-call counts over equal decoded results. HTTP overhead, native runtime and Lean refinement remain acceptance gaps. [Evidence](../research/verification/20261228-1750-rpc2-same-view-json-batching/README.md).

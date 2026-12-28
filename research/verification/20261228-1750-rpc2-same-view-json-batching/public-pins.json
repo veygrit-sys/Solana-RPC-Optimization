@@ -1,0 +1,12 @@
+[
+  {
+    "path": "methods/http/getMultipleAccounts.md",
+    "blob": "ea396d044bb7aaba009d1af4b6f5168de4ffb98b",
+    "commit": "54d880281736fa45e0d8f3c87a4c87a5f6161447"
+  },
+  {
+    "path": "methods/http/getAccountInfo.md",
+    "blob": "d19a0ef555dcb2d3cd5cdec901530ab64094e5b4",
+    "commit": "54d880281736fa45e0d8f3c87a4c87a5f6161447"
+  }
+]
