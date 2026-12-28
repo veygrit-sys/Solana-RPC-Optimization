@@ -1,0 +1,30 @@
+# Fixed-view Solana RPC request coalescing and exact response reconstruction
+
+An SDK-compatible public-good research harness for fixed-view batch planning, positional reconstruction, null/empty distinction, and gap-safe recovery. Solana-specific constraints include the 100-address RPC limit and view identity across slots and forks.
+
+## Review status
+Private research package for internal review before any grant application. All existing results are preliminary and scoped to the specified inputs. No grant award, open-source release or production integration is represented. No paid CI, real funds, signing, deployment or external application. The applicant is an independent researcher based in Japan; sponsor eligibility, identity, terms and release rights require confirmation before submission.
+
+## Evidence at a glance
+
+| Evidence | Result | Scope |
+|---|---|---|
+| Original deduplication | 5,461 sequences, zero disagreement | synthetic |
+| Fixed-view projection | 28,640 comparisons, zero disagreement; 324 wrong account-only results | synthetic, repeated configurations |
+| Batch planning | 21→1 / 21→4 / 21→21 requests depending on distinct keys; 10 inconsistent responses rejected | computed counts only; exact positional contract |
+| Adaptive projection | 8.208x repeated, 0.961x unique, 1.024x mixed | original CPU-only timings; unchanged peak RSS |
+| Recovery and slot obligations | 13,970 resume conditions, 4,665 slot conditions; Lean Frontier/Slot logs retained | model-only, no real RPC |
+
+## Start here
+
+- [Five-minute reproduction](Resume.md)
+- [Grant proposal](proposal/GRANT-PROPOSAL.md)
+- [Research plan](ROADMAP.md)
+- [Limits](LIMITATIONS.md)
+- [Sources and provenance](SOURCES.md)
+- [Migration validation](VERIFICATION.md)
+
+- [Fixed-view model and batch planner](research/paired-projection-20261228/README.md)
+- [Gap-safe recovery](research/reviews/SO001.md)
+- [Slot check and its counterexample](research/reviews/SO007.md)
+- [English research report](papers/Solana_RPC_EN.pdf) · [Japanese research report](papers/Solana_RPC_JA.pdf) · [LaTeX EN](papers/Solana_RPC_EN.tex) · [LaTeX JA](papers/Solana_RPC_JA.tex)
