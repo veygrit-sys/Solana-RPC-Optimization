@@ -1,0 +1,57 @@
+{
+  "scope": "Planner only: 8192 synthetic distinct string keys; not network latency. 12 alternating pairs, 2000 operations per measurement after warmup.",
+  "iterations": 2000,
+  "rows": [
+    {
+      "before_us": 44.280371,
+      "after_us": 20.91867350000001
+    },
+    {
+      "before_us": 28.113767000000024,
+      "after_us": 19.16622799999999
+    },
+    {
+      "before_us": 28.590716999999984,
+      "after_us": 22.28090549999999
+    },
+    {
+      "before_us": 29.856578500000012,
+      "after_us": 22.802858500000013
+    },
+    {
+      "before_us": 29.648083999999983,
+      "after_us": 21.396275000000003
+    },
+    {
+      "before_us": 29.932823499999984,
+      "after_us": 26.49974000000003
+    },
+    {
+      "before_us": 29.645404499999984,
+      "after_us": 22.178461000000027
+    },
+    {
+      "before_us": 27.296132,
+      "after_us": 22.00498949999997
+    },
+    {
+      "before_us": 24.166998500000087,
+      "after_us": 24.17895150000004
+    },
+    {
+      "before_us": 30.595301500000005,
+      "after_us": 17.019166499999987
+    },
+    {
+      "before_us": 21.84173199999998,
+      "after_us": 19.317574000000036
+    },
+    {
+      "before_us": 25.63953700000002,
+      "after_us": 22.46884399999999
+    }
+  ],
+  "medianOldUs": 29.645404499999984,
+  "medianNewUs": 22.178461000000027,
+  "medianSpeedup": 1.3093349020255507
+}

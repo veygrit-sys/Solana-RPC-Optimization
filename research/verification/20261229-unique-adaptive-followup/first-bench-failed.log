@@ -1,0 +1,34 @@
+completed mixed-32768-301 worker 0
+completed mixed-32768-301 worker 1
+completed unique-16384-small worker 0
+completed unique-16384-small worker 1
+completed unique-16384-large worker 0
+completed unique-16384-large worker 1
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 4902942
+- 4902910
+       ^
+
+    at file:///workspace/scratch/7c44a544cb06/solana-unique-followup/paired-bench.mjs:69:227
+    at Array.from (<anonymous>)
+    at file:///workspace/scratch/7c44a544cb06/solana-unique-followup/paired-bench.mjs:69:44
+    at Array.flatMap (<anonymous>)
+    at file:///workspace/scratch/7c44a544cb06/solana-unique-followup/paired-bench.mjs:69:27
+    at Array.map (<anonymous>)
+    at file:///workspace/scratch/7c44a544cb06/solana-unique-followup/paired-bench.mjs:63:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 4902942,
+  expected: 4902910,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
