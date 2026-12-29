@@ -1,0 +1,660 @@
+
+--- quick-1.stdout ---
+{"project": "Solana-Systems-Research", "cases": 5461, "python": "3.12.16", "mismatches": 0}
+
+--- quick-2.stdout ---
+{"case_inputs": 10960, "comparisons": 28640, "incorrect_account_only": 324, "mismatches": 0}
+
+--- quick-3.stdout ---
+{
+  "boundary": "synthetic trusted frozen view, ordered values; no native RPC",
+  "cohorts": {
+    "duplicate": {
+      "deduplicated_batch_requests": 1,
+      "input_rows": 2048,
+      "standard_batch_requests": 21
+    },
+    "mixed": {
+      "deduplicated_batch_requests": 4,
+      "input_rows": 2048,
+      "standard_batch_requests": 21
+    },
+    "unique": {
+      "deduplicated_batch_requests": 21,
+      "input_rows": 2048,
+      "standard_batch_requests": 21
+    }
+  },
+  "exhaustive_sequences": 5461,
+  "large_cases": 3,
+  "mismatches": 0,
+  "rejected_wrong_replies": 10
+}
+
+--- node-version.stdout ---
+v24.24.0
+
+--- sdk-demo.stdout ---
+{"status":"PASS","kit":"8.7.0","inputPositions":3,"stockRequestedKeys":3,"autoRequestedKeys":2,"nullPreserved":true,"fullOutputEqual":true,"unsafeAutoRejected":true,"scope":"actual Kit, synthetic loopback HTTP, no live RPC"}
+
+--- stable-sdk.stdout ---
+TAP version 13
+# Subtest: windowed history equality and dedup
+ok 1 - windowed history equality and dedup
+  ---
+  duration_ms: 63.112839
+  type: 'test'
+  ...
+# Subtest: unique path uses identical batches
+ok 2 - unique path uses identical batches
+  ---
+  duration_ms: 16.630613
+  type: 'test'
+  ...
+# Subtest: fails closed on missing view, stale, partial, errors, cancellation
+ok 3 - fails closed on missing view, stale, partial, errors, cancellation
+  ---
+  duration_ms: 4.358361
+  type: 'test'
+  ...
+# Subtest: order, null and windows 0/1
+ok 4 - order, null and windows 0/1
+  ---
+  duration_ms: 3.02021
+  type: 'test'
+  ...
+# Subtest: order, null and windows 0/17
+ok 5 - order, null and windows 0/17
+  ---
+  duration_ms: 0.300754
+  type: 'test'
+  ...
+# Subtest: order, null and windows 0/301
+ok 6 - order, null and windows 0/301
+  ---
+  duration_ms: 0.176737
+  type: 'test'
+  ...
+# Subtest: order, null and windows 0/20000
+ok 7 - order, null and windows 0/20000
+  ---
+  duration_ms: 0.198299
+  type: 'test'
+  ...
+# Subtest: order, null and windows 1/1
+ok 8 - order, null and windows 1/1
+  ---
+  duration_ms: 11.160251
+  type: 'test'
+  ...
+# Subtest: order, null and windows 1/17
+ok 9 - order, null and windows 1/17
+  ---
+  duration_ms: 0.829302
+  type: 'test'
+  ...
+# Subtest: order, null and windows 1/301
+ok 10 - order, null and windows 1/301
+  ---
+  duration_ms: 0.445843
+  type: 'test'
+  ...
+# Subtest: order, null and windows 1/20000
+ok 11 - order, null and windows 1/20000
+  ---
+  duration_ms: 0.525433
+  type: 'test'
+  ...
+# Subtest: order, null and windows 99/1
+ok 12 - order, null and windows 99/1
+  ---
+  duration_ms: 0.773067
+  type: 'test'
+  ...
+# Subtest: order, null and windows 99/17
+ok 13 - order, null and windows 99/17
+  ---
+  duration_ms: 1.514847
+  type: 'test'
+  ...
+# Subtest: order, null and windows 99/301
+ok 14 - order, null and windows 99/301
+  ---
+  duration_ms: 1.514026
+  type: 'test'
+  ...
+# Subtest: order, null and windows 99/20000
+ok 15 - order, null and windows 99/20000
+  ---
+  duration_ms: 1.088364
+  type: 'test'
+  ...
+# Subtest: order, null and windows 100/1
+ok 16 - order, null and windows 100/1
+  ---
+  duration_ms: 0.745585
+  type: 'test'
+  ...
+# Subtest: order, null and windows 100/17
+ok 17 - order, null and windows 100/17
+  ---
+  duration_ms: 1.680958
+  type: 'test'
+  ...
+# Subtest: order, null and windows 100/301
+ok 18 - order, null and windows 100/301
+  ---
+  duration_ms: 1.055123
+  type: 'test'
+  ...
+# Subtest: order, null and windows 100/20000
+ok 19 - order, null and windows 100/20000
+  ---
+  duration_ms: 1.064598
+  type: 'test'
+  ...
+# Subtest: order, null and windows 101/1
+ok 20 - order, null and windows 101/1
+  ---
+  duration_ms: 2.317089
+  type: 'test'
+  ...
+# Subtest: order, null and windows 101/17
+ok 21 - order, null and windows 101/17
+  ---
+  duration_ms: 0.425813
+  type: 'test'
+  ...
+# Subtest: order, null and windows 101/301
+ok 22 - order, null and windows 101/301
+  ---
+  duration_ms: 0.553476
+  type: 'test'
+  ...
+# Subtest: order, null and windows 101/20000
+ok 23 - order, null and windows 101/20000
+  ---
+  duration_ms: 0.428978
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8191/1
+ok 24 - order, null and windows 8191/1
+  ---
+  duration_ms: 2.444961
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8191/17
+ok 25 - order, null and windows 8191/17
+  ---
+  duration_ms: 12.256116
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8191/301
+ok 26 - order, null and windows 8191/301
+  ---
+  duration_ms: 12.532313
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8191/20000
+ok 27 - order, null and windows 8191/20000
+  ---
+  duration_ms: 6.848391
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8192/1
+ok 28 - order, null and windows 8192/1
+  ---
+  duration_ms: 3.498162
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8192/17
+ok 29 - order, null and windows 8192/17
+  ---
+  duration_ms: 3.78776
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8192/301
+ok 30 - order, null and windows 8192/301
+  ---
+  duration_ms: 7.255164
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8192/20000
+ok 31 - order, null and windows 8192/20000
+  ---
+  duration_ms: 3.270368
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8193/1
+ok 32 - order, null and windows 8193/1
+  ---
+  duration_ms: 0.813097
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8193/17
+ok 33 - order, null and windows 8193/17
+  ---
+  duration_ms: 2.171529
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8193/301
+ok 34 - order, null and windows 8193/301
+  ---
+  duration_ms: 6.693077
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8193/20000
+ok 35 - order, null and windows 8193/20000
+  ---
+  duration_ms: 4.15894
+  type: 'test'
+  ...
+# Subtest: order, null and windows 20000/1
+ok 36 - order, null and windows 20000/1
+  ---
+  duration_ms: 3.582168
+  type: 'test'
+  ...
+# Subtest: order, null and windows 20000/17
+ok 37 - order, null and windows 20000/17
+  ---
+  duration_ms: 8.264659
+  type: 'test'
+  ...
+# Subtest: order, null and windows 20000/301
+ok 38 - order, null and windows 20000/301
+  ---
+  duration_ms: 17.510004
+  type: 'test'
+  ...
+# Subtest: order, null and windows 20000/20000
+ok 39 - order, null and windows 20000/20000
+  ---
+  duration_ms: 14.014551
+  type: 'test'
+  ...
+# Subtest: unique bypass is exactly same batch sequence, with or without duplicate hint
+ok 40 - unique bypass is exactly same batch sequence, with or without duplicate hint
+  ---
+  duration_ms: 41.56329
+  type: 'test'
+  ...
+# Subtest: default does not need snapshot and never coalesces across batch
+ok 41 - default does not need snapshot and never coalesces across batch
+  ---
+  duration_ms: 0.733968
+  type: 'test'
+  ...
+# Subtest: auto reduces repeated calls
+ok 42 - auto reduces repeated calls
+  ---
+  duration_ms: 0.39761
+  type: 'test'
+  ...
+# Subtest: no snapshot, bad options, stale/future/short/error fail closed
+ok 43 - no snapshot, bad options, stale/future/short/error fail closed
+  ---
+  duration_ms: 0.905017
+  type: 'test'
+  ...
+# Subtest: abort before first request and in-flight abort
+ok 44 - abort before first request and in-flight abort
+  ---
+  duration_ms: 0.373294
+  type: 'test'
+  ...
+# Subtest: stream preserves ordered windows and cancellation
+ok 45 - stream preserves ordered windows and cancellation
+  ---
+  duration_ms: 1.55663
+  type: 'test'
+  ...
+1..45
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 383.419994
+
+--- candidate-regression.stdout ---
+TAP version 13
+# Subtest: windowed history equality and dedup
+ok 1 - windowed history equality and dedup
+  ---
+  duration_ms: 68.831363
+  type: 'test'
+  ...
+# Subtest: unique path uses identical batches
+ok 2 - unique path uses identical batches
+  ---
+  duration_ms: 15.175415
+  type: 'test'
+  ...
+# Subtest: fails closed on missing view, stale, partial, errors, cancellation
+ok 3 - fails closed on missing view, stale, partial, errors, cancellation
+  ---
+  duration_ms: 2.996024
+  type: 'test'
+  ...
+# Subtest: exact decision and result parity, deterministic lengths, offsets, distributions
+ok 4 - exact decision and result parity, deterministic lengths, offsets, distributions
+  ---
+  duration_ms: 364.111002
+  type: 'test'
+  ...
+# Subtest: all-distinct early cutoff reduces reads without changing stock decision
+ok 5 - all-distinct early cutoff reduces reads without changing stock decision
+  ---
+  duration_ms: 1.471562
+  type: 'test'
+  ...
+# Subtest: misleading sample: stop building the full map when threshold becomes impossible
+ok 6 - misleading sample: stop building the full map when threshold becomes impossible
+  ---
+  duration_ms: 11.92122
+  type: 'test'
+  ...
+# Subtest: order, null and windows 0/1
+ok 7 - order, null and windows 0/1
+  ---
+  duration_ms: 4.362427
+  type: 'test'
+  ...
+# Subtest: order, null and windows 0/17
+ok 8 - order, null and windows 0/17
+  ---
+  duration_ms: 0.335136
+  type: 'test'
+  ...
+# Subtest: order, null and windows 0/301
+ok 9 - order, null and windows 0/301
+  ---
+  duration_ms: 0.109355
+  type: 'test'
+  ...
+# Subtest: order, null and windows 0/20000
+ok 10 - order, null and windows 0/20000
+  ---
+  duration_ms: 0.084788
+  type: 'test'
+  ...
+# Subtest: order, null and windows 1/1
+ok 11 - order, null and windows 1/1
+  ---
+  duration_ms: 13.319863
+  type: 'test'
+  ...
+# Subtest: order, null and windows 1/17
+ok 12 - order, null and windows 1/17
+  ---
+  duration_ms: 0.734429
+  type: 'test'
+  ...
+# Subtest: order, null and windows 1/301
+ok 13 - order, null and windows 1/301
+  ---
+  duration_ms: 0.425323
+  type: 'test'
+  ...
+# Subtest: order, null and windows 1/20000
+ok 14 - order, null and windows 1/20000
+  ---
+  duration_ms: 0.296458
+  type: 'test'
+  ...
+# Subtest: order, null and windows 99/1
+ok 15 - order, null and windows 99/1
+  ---
+  duration_ms: 2.532964
+  type: 'test'
+  ...
+# Subtest: order, null and windows 99/17
+ok 16 - order, null and windows 99/17
+  ---
+  duration_ms: 2.980235
+  type: 'test'
+  ...
+# Subtest: order, null and windows 99/301
+ok 17 - order, null and windows 99/301
+  ---
+  duration_ms: 0.568899
+  type: 'test'
+  ...
+# Subtest: order, null and windows 99/20000
+ok 18 - order, null and windows 99/20000
+  ---
+  duration_ms: 1.143898
+  type: 'test'
+  ...
+# Subtest: order, null and windows 100/1
+ok 19 - order, null and windows 100/1
+  ---
+  duration_ms: 1.031858
+  type: 'test'
+  ...
+# Subtest: order, null and windows 100/17
+ok 20 - order, null and windows 100/17
+  ---
+  duration_ms: 1.894991
+  type: 'test'
+  ...
+# Subtest: order, null and windows 100/301
+ok 21 - order, null and windows 100/301
+  ---
+  duration_ms: 1.382318
+  type: 'test'
+  ...
+# Subtest: order, null and windows 100/20000
+ok 22 - order, null and windows 100/20000
+  ---
+  duration_ms: 2.394726
+  type: 'test'
+  ...
+# Subtest: order, null and windows 101/1
+ok 23 - order, null and windows 101/1
+  ---
+  duration_ms: 0.485503
+  type: 'test'
+  ...
+# Subtest: order, null and windows 101/17
+ok 24 - order, null and windows 101/17
+  ---
+  duration_ms: 0.275196
+  type: 'test'
+  ...
+# Subtest: order, null and windows 101/301
+ok 25 - order, null and windows 101/301
+  ---
+  duration_ms: 0.537271
+  type: 'test'
+  ...
+# Subtest: order, null and windows 101/20000
+ok 26 - order, null and windows 101/20000
+  ---
+  duration_ms: 0.383129
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8191/1
+ok 27 - order, null and windows 8191/1
+  ---
+  duration_ms: 3.907926
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8191/17
+ok 28 - order, null and windows 8191/17
+  ---
+  duration_ms: 12.487706
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8191/301
+ok 29 - order, null and windows 8191/301
+  ---
+  duration_ms: 12.507355
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8191/20000
+ok 30 - order, null and windows 8191/20000
+  ---
+  duration_ms: 5.562475
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8192/1
+ok 31 - order, null and windows 8192/1
+  ---
+  duration_ms: 2.442558
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8192/17
+ok 32 - order, null and windows 8192/17
+  ---
+  duration_ms: 2.41075
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8192/301
+ok 33 - order, null and windows 8192/301
+  ---
+  duration_ms: 6.322517
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8192/20000
+ok 34 - order, null and windows 8192/20000
+  ---
+  duration_ms: 4.750524
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8193/1
+ok 35 - order, null and windows 8193/1
+  ---
+  duration_ms: 1.421847
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8193/17
+ok 36 - order, null and windows 8193/17
+  ---
+  duration_ms: 3.662641
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8193/301
+ok 37 - order, null and windows 8193/301
+  ---
+  duration_ms: 3.555269
+  type: 'test'
+  ...
+# Subtest: order, null and windows 8193/20000
+ok 38 - order, null and windows 8193/20000
+  ---
+  duration_ms: 4.699836
+  type: 'test'
+  ...
+# Subtest: order, null and windows 20000/1
+ok 39 - order, null and windows 20000/1
+  ---
+  duration_ms: 5.260363
+  type: 'test'
+  ...
+# Subtest: order, null and windows 20000/17
+ok 40 - order, null and windows 20000/17
+  ---
+  duration_ms: 9.274224
+  type: 'test'
+  ...
+# Subtest: order, null and windows 20000/301
+ok 41 - order, null and windows 20000/301
+  ---
+  duration_ms: 25.979237
+  type: 'test'
+  ...
+# Subtest: order, null and windows 20000/20000
+ok 42 - order, null and windows 20000/20000
+  ---
+  duration_ms: 27.862311
+  type: 'test'
+  ...
+# Subtest: unique bypass is exactly same batch sequence, with or without duplicate hint
+ok 43 - unique bypass is exactly same batch sequence, with or without duplicate hint
+  ---
+  duration_ms: 32.962271
+  type: 'test'
+  ...
+# Subtest: default does not need snapshot and never coalesces across batch
+ok 44 - default does not need snapshot and never coalesces across batch
+  ---
+  duration_ms: 0.527147
+  type: 'test'
+  ...
+# Subtest: auto reduces repeated calls
+ok 45 - auto reduces repeated calls
+  ---
+  duration_ms: 0.481958
+  type: 'test'
+  ...
+# Subtest: no snapshot, bad options, stale/future/short/error fail closed
+ok 46 - no snapshot, bad options, stale/future/short/error fail closed
+  ---
+  duration_ms: 0.98659
+  type: 'test'
+  ...
+# Subtest: abort before first request and in-flight abort
+ok 47 - abort before first request and in-flight abort
+  ---
+  duration_ms: 0.417871
+  type: 'test'
+  ...
+# Subtest: stream preserves ordered windows and cancellation
+ok 48 - stream preserves ordered windows and cancellation
+  ---
+  duration_ms: 1.722381
+  type: 'test'
+  ...
+1..48
+# tests 48
+# suites 0
+# pass 48
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 511.805382
+
+--- candidate-bench.stderr ---
+completed mixed-8192-301 worker 0
+completed mixed-8192-301 worker 1
+completed unique-16384-small worker 0
+completed unique-16384-small worker 1
+completed unique-16384-large worker 0
+completed unique-16384-large worker 1
+
+--- lean-version.stdout ---
+Lean (version 4.30.0, x86_64-unknown-linux-gnu, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+
+--- lean-1.stdout ---
+
+--- lean-1.stderr ---
+
+--- lean-2.stdout ---
+
+--- lean-2.stderr ---
+
+--- lean-3.stdout ---
+'frontierCannotSkip' does not depend on any axioms
+'positiveProgress' does not depend on any axioms
+
+--- lean-3.stderr ---
+
+--- lean-4.stdout ---
+'exactAtOrAbove' does not depend on any axioms
+
+--- lean-4.stderr ---
+
+--- lean-5.stdout ---
+'Windowed.window_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windowed.run_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windowed.no_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+--- lean-5.stderr ---
+
+--- offline npm ci ---
+added 47 packages in 935ms; exit 0 (cached installation; no network)

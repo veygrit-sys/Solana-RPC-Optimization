@@ -1,0 +1,63 @@
+{
+  "mode": "all",
+  "execution": "PASS",
+  "steps": [
+    {
+      "step": "quick-1",
+      "exit": 0
+    },
+    {
+      "step": "quick-2",
+      "exit": 0
+    },
+    {
+      "step": "quick-3",
+      "exit": 0
+    },
+    {
+      "step": "node-version",
+      "exit": 0
+    },
+    {
+      "step": "sdk-demo",
+      "exit": 0
+    },
+    {
+      "step": "stable-sdk",
+      "exit": 0
+    },
+    {
+      "step": "candidate-regression",
+      "exit": 0
+    },
+    {
+      "step": "candidate-bench",
+      "exit": 0
+    },
+    {
+      "step": "lean-version",
+      "exit": 0
+    },
+    {
+      "step": "lean-1",
+      "exit": 0
+    },
+    {
+      "step": "lean-2",
+      "exit": 0
+    },
+    {
+      "step": "lean-3",
+      "exit": 0
+    },
+    {
+      "step": "lean-4",
+      "exit": 0
+    },
+    {
+      "step": "lean-5",
+      "exit": 0
+    }
+  ],
+  "scope": "synthetic local reproduction; PASS means execution only, not production or performance gates"
+}
