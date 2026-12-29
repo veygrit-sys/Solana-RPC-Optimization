@@ -1,6 +1,12 @@
 # Solana RPC Optimization — reviewer reproduction guide
 
-Private research; read-only client SDK and experimental planner, not a production validator or upstream-accepted patch. The applicant reports submitting a USD 100,000 Solana Foundation Developer Tooling grant application on 2026-12-29 JST. No award, agreed funding or production deployment is claimed. The older USD 65,000 planning document is historical, not the submitted budget. Repository access requires authorization from its owner; nothing is published or shared by this guide.
+## Research paper — 29 December 2026
+
+**[Bounded Read Coalescing and Reproducible RPC Optimization for Solana (PDF, English / Japanese, 6 pages)](papers/Solana_RPC_Research_Preprint_Bilingual_20261229.pdf)**
+
+Technical preprint summarizing the existing reproducible research, measured results, formal-model scope, and unresolved limitations. English first, Japanese second. Not peer-reviewed; no grant award or production integration is claimed. SHA-256: `45c82c21ca9fbb9d2da3f903bd9526e54dba4983eabcb1f68cbd48758ca7dfe2`.
+
+Research candidate; read-only client SDK and experimental planner, not a production validator or upstream-accepted patch. The applicant reports submitting a USD 100,000 Solana Foundation Developer Tooling grant application on 2026-12-29 JST. No award, agreed funding or production deployment is claimed. The older USD 65,000 planning document is historical, not the submitted budget. The owner has made this repository public; the SDK package remains unpublished as a production package.
 
 ## Start here
 
