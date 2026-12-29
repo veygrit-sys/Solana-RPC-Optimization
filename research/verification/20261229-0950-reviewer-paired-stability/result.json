@@ -1,0 +1,38 @@
+{
+  "input_commit": "2ab580f28d1e5421006174ee24d44114531290e0",
+  "summary_sha": "bbab251b297577b1bdc535881f3c22ad80c9283f",
+  "raw_sha": "7774973f3ab6ce4c3f0cf9a896e7d091139452f8",
+  "scope": "recomputation of the saved comparison; nearest-rank p50; no new observations",
+  "workloads": [
+    {
+      "case": "mixed-8192-301",
+      "pairs": 12,
+      "p50_stock_over_candidate": 31.65756307852669,
+      "p50_paired_ratio": 27.42096777050851,
+      "minimum_paired_ratio": 9.192480472563087,
+      "pairs_ge_1": 12,
+      "pairs_ge_1_5": 12,
+      "same_normalized_io": false
+    },
+    {
+      "case": "unique-16384-small",
+      "pairs": 12,
+      "p50_stock_over_candidate": 1.0187457836256055,
+      "p50_paired_ratio": 1.0187457836256055,
+      "minimum_paired_ratio": 0.7629429646455322,
+      "pairs_ge_1": 7,
+      "pairs_ge_1_5": 2,
+      "same_normalized_io": true
+    },
+    {
+      "case": "unique-16384-large",
+      "pairs": 12,
+      "p50_stock_over_candidate": 0.9787542046393702,
+      "p50_paired_ratio": 1.010134879544065,
+      "minimum_paired_ratio": 0.785577915138664,
+      "pairs_ge_1": 7,
+      "pairs_ge_1_5": 0,
+      "same_normalized_io": true
+    }
+  ]
+}
